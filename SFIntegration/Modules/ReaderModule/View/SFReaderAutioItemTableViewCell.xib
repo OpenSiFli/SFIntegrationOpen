@@ -1,0 +1,185 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="21701" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_12" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="21678"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <tableViewCell contentMode="scaleToFill" selectionStyle="default" indentationWidth="10" rowHeight="169" id="KGk-i7-Jjw" customClass="SFReaderAutioItemTableViewCell" customModule="SFIntegration" customModuleProvider="target">
+            <rect key="frame" x="0.0" y="0.0" width="406" height="169"/>
+            <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+            <tableViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" tableViewCell="KGk-i7-Jjw" id="H2p-sc-9uM">
+                <rect key="frame" x="0.0" y="0.0" width="406" height="169"/>
+                <autoresizingMask key="autoresizingMask"/>
+                <subviews>
+                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="AUDIO" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="yjS-pq-rl8" userLabel="catLabel">
+                        <rect key="frame" x="20" y="9.9999999999999982" width="50" height="19.333333333333329"/>
+                        <constraints>
+                            <constraint firstAttribute="width" constant="50" id="ARL-ND-L6d"/>
+                        </constraints>
+                        <fontDescription key="fontDescription" type="system" pointSize="16"/>
+                        <color key="textColor" red="0.40000000000000002" green="0.40000000000000002" blue="0.40000000000000002" alpha="1" colorSpace="calibratedRGB"/>
+                        <nil key="highlightedColor"/>
+                    </label>
+                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="lJO-3z-4UX" userLabel="onBtn">
+                        <rect key="frame" x="270" y="4.6666666666666679" width="80" height="30.000000000000004"/>
+                        <color key="backgroundColor" red="0.44705882349999998" green="0.71764705880000002" blue="0.97647058819999999" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
+                        <constraints>
+                            <constraint firstAttribute="height" constant="30" id="CRX-Rs-Ix5"/>
+                            <constraint firstAttribute="width" constant="80" id="oeQ-6x-l2Y"/>
+                        </constraints>
+                        <fontDescription key="fontDescription" type="system" pointSize="15"/>
+                        <inset key="imageEdgeInsets" minX="0.0" minY="0.0" maxX="2.2250738585072014e-308" maxY="0.0"/>
+                        <state key="normal" title="ON"/>
+                        <connections>
+                            <action selector="onOnBtnTouch:" destination="KGk-i7-Jjw" eventType="touchUpInside" id="Ud2-tK-JOU"/>
+                        </connections>
+                    </button>
+                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="uNQ-MI-M01" userLabel="typeBtn">
+                        <rect key="frame" x="90" y="4.6666666666666679" width="160" height="30.000000000000004"/>
+                        <color key="backgroundColor" red="0.59999999999999998" green="0.59999999999999998" blue="0.59999999999999998" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
+                        <constraints>
+                            <constraint firstAttribute="height" constant="30" id="Hyj-7Q-hJF"/>
+                            <constraint firstAttribute="width" constant="160" id="Tak-Zd-Lar"/>
+                        </constraints>
+                        <fontDescription key="fontDescription" type="system" pointSize="15"/>
+                        <inset key="imageEdgeInsets" minX="0.0" minY="0.0" maxX="2.2250738585072014e-308" maxY="0.0"/>
+                        <state key="normal" title="ble_audio_dump_type"/>
+                        <connections>
+                            <action selector="onTypeBtnTouch:" destination="KGk-i7-Jjw" eventType="touchUpInside" id="toI-X2-PaA"/>
+                        </connections>
+                    </button>
+                    <textField opaque="NO" contentMode="scaleToFill" horizontalHuggingPriority="248" contentHorizontalAlignment="left" contentVerticalAlignment="center" borderStyle="roundedRect" placeholder="SEND CMD" textAlignment="natural" minimumFontSize="17" translatesAutoresizingMaskIntoConstraints="NO" id="oj2-BK-Gls" userLabel="cmdTextFiled">
+                        <rect key="frame" x="90" y="44.666666666666664" width="160" height="29.999999999999993"/>
+                        <constraints>
+                            <constraint firstAttribute="height" constant="30" id="qbn-5k-6Yt"/>
+                        </constraints>
+                        <fontDescription key="fontDescription" type="system" pointSize="14"/>
+                        <textInputTraits key="textInputTraits"/>
+                    </textField>
+                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="NuZ-25-IdM" userLabel="sendBtn">
+                        <rect key="frame" x="270" y="44.666666666666664" width="80" height="29.999999999999993"/>
+                        <color key="backgroundColor" red="0.44705882349999998" green="0.71764705880000002" blue="0.97647058819999999" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
+                        <constraints>
+                            <constraint firstAttribute="width" constant="80" id="1wU-nm-KbP"/>
+                            <constraint firstAttribute="height" constant="30" id="bkm-mm-RLk"/>
+                        </constraints>
+                        <fontDescription key="fontDescription" type="system" pointSize="14"/>
+                        <inset key="imageEdgeInsets" minX="0.0" minY="0.0" maxX="2.2250738585072014e-308" maxY="0.0"/>
+                        <state key="normal" title="SEND CMD"/>
+                        <connections>
+                            <action selector="onSendBtnTouch:" destination="KGk-i7-Jjw" eventType="touchUpInside" id="f0H-7N-iu3"/>
+                        </connections>
+                    </button>
+                    <textField opaque="NO" contentMode="scaleToFill" horizontalHuggingPriority="248" contentHorizontalAlignment="left" contentVerticalAlignment="center" borderStyle="roundedRect" placeholder="DELAY" textAlignment="natural" minimumFontSize="17" translatesAutoresizingMaskIntoConstraints="NO" id="ktG-si-VOM" userLabel="delayTextFiled">
+                        <rect key="frame" x="90" y="84.666666666666671" width="160" height="30"/>
+                        <constraints>
+                            <constraint firstAttribute="height" constant="30" id="SaL-fU-8VL"/>
+                        </constraints>
+                        <fontDescription key="fontDescription" type="system" pointSize="14"/>
+                        <textInputTraits key="textInputTraits"/>
+                    </textField>
+                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="iF2-fB-sAA" userLabel="delayBtn">
+                        <rect key="frame" x="270" y="84.666666666666671" width="80" height="30"/>
+                        <color key="backgroundColor" red="0.44705882349999998" green="0.71764705880000002" blue="0.97647058819999999" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
+                        <constraints>
+                            <constraint firstAttribute="height" constant="30" id="dGy-fK-2vT"/>
+                        </constraints>
+                        <fontDescription key="fontDescription" type="system" pointSize="15"/>
+                        <inset key="imageEdgeInsets" minX="0.0" minY="0.0" maxX="2.2250738585072014e-308" maxY="0.0"/>
+                        <state key="normal" title="DELAY"/>
+                        <connections>
+                            <action selector="onDelayBtnTouch:" destination="KGk-i7-Jjw" eventType="touchUpInside" id="28M-Ew-t1X"/>
+                        </connections>
+                    </button>
+                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="DzC-ux-GDV" userLabel="clearBtn">
+                        <rect key="frame" x="270" y="124.66666666666669" width="80" height="30"/>
+                        <color key="backgroundColor" red="0.44705882349999998" green="0.71764705880000002" blue="0.97647058819999999" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
+                        <constraints>
+                            <constraint firstAttribute="height" constant="30" id="ckj-PI-B5n"/>
+                        </constraints>
+                        <fontDescription key="fontDescription" type="system" pointSize="15"/>
+                        <inset key="imageEdgeInsets" minX="0.0" minY="0.0" maxX="2.2250738585072014e-308" maxY="0.0"/>
+                        <state key="normal" title="CLEAR"/>
+                        <connections>
+                            <action selector="onClearBtnTouch:" destination="KGk-i7-Jjw" eventType="touchUpInside" id="4hX-KG-Oj4"/>
+                        </connections>
+                    </button>
+                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="46e-sV-wbu" userLabel="getBtn">
+                        <rect key="frame" x="90" y="124.66666666666669" width="75" height="30"/>
+                        <color key="backgroundColor" red="0.44705882349999998" green="0.71764705880000002" blue="0.97647058819999999" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
+                        <constraints>
+                            <constraint firstAttribute="height" constant="30" id="B0l-8N-64c"/>
+                            <constraint firstAttribute="width" constant="75" id="rZ0-jS-heA"/>
+                        </constraints>
+                        <fontDescription key="fontDescription" type="system" pointSize="14"/>
+                        <inset key="imageEdgeInsets" minX="0.0" minY="0.0" maxX="2.2250738585072014e-308" maxY="0.0"/>
+                        <state key="normal" title="GET DUMP"/>
+                        <connections>
+                            <action selector="onGetBtnTouch:" destination="KGk-i7-Jjw" eventType="touchUpInside" id="A5c-LU-vSE"/>
+                        </connections>
+                    </button>
+                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="wiL-oY-aRQ" userLabel="shareBtn">
+                        <rect key="frame" x="175" y="124.66666666666669" width="75" height="30"/>
+                        <color key="backgroundColor" red="0.44705882349999998" green="0.71764705880000002" blue="0.97647058819999999" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
+                        <constraints>
+                            <constraint firstAttribute="height" constant="30" id="85x-74-7WM"/>
+                            <constraint firstAttribute="width" constant="75" id="Q6W-uA-DJw"/>
+                        </constraints>
+                        <fontDescription key="fontDescription" type="system" pointSize="14"/>
+                        <inset key="imageEdgeInsets" minX="0.0" minY="0.0" maxX="2.2250738585072014e-308" maxY="0.0"/>
+                        <state key="normal" title="Share"/>
+                        <connections>
+                            <action selector="onShareBtnTouch:" destination="KGk-i7-Jjw" eventType="touchUpInside" id="faE-zu-h8x"/>
+                        </connections>
+                    </button>
+                </subviews>
+                <constraints>
+                    <constraint firstItem="lJO-3z-4UX" firstAttribute="leading" secondItem="uNQ-MI-M01" secondAttribute="trailing" constant="20" id="0TZ-e0-POZ"/>
+                    <constraint firstItem="uNQ-MI-M01" firstAttribute="trailing" secondItem="oj2-BK-Gls" secondAttribute="trailing" id="1ue-NG-tYF"/>
+                    <constraint firstItem="DzC-ux-GDV" firstAttribute="top" secondItem="iF2-fB-sAA" secondAttribute="bottom" constant="10" id="3Ua-4g-32y"/>
+                    <constraint firstItem="DzC-ux-GDV" firstAttribute="trailing" secondItem="iF2-fB-sAA" secondAttribute="trailing" id="3cF-no-Hq0"/>
+                    <constraint firstItem="DzC-ux-GDV" firstAttribute="leading" secondItem="iF2-fB-sAA" secondAttribute="leading" id="6dC-ta-lP2"/>
+                    <constraint firstItem="yjS-pq-rl8" firstAttribute="leading" secondItem="H2p-sc-9uM" secondAttribute="leading" constant="20" id="8hP-gG-vmh"/>
+                    <constraint firstItem="uNQ-MI-M01" firstAttribute="leading" secondItem="oj2-BK-Gls" secondAttribute="leading" id="Bob-f6-YqR"/>
+                    <constraint firstItem="wiL-oY-aRQ" firstAttribute="trailing" secondItem="ktG-si-VOM" secondAttribute="trailing" id="Bqw-dw-ysH"/>
+                    <constraint firstItem="wiL-oY-aRQ" firstAttribute="centerY" secondItem="46e-sV-wbu" secondAttribute="centerY" id="CjA-JV-d29"/>
+                    <constraint firstItem="uNQ-MI-M01" firstAttribute="centerY" secondItem="yjS-pq-rl8" secondAttribute="centerY" id="Jli-cJ-WyJ"/>
+                    <constraint firstItem="yjS-pq-rl8" firstAttribute="top" secondItem="H2p-sc-9uM" secondAttribute="top" constant="10" id="K9c-9u-c8o"/>
+                    <constraint firstItem="NuZ-25-IdM" firstAttribute="centerY" secondItem="oj2-BK-Gls" secondAttribute="centerY" id="UgN-ki-ekV"/>
+                    <constraint firstItem="ktG-si-VOM" firstAttribute="top" secondItem="oj2-BK-Gls" secondAttribute="bottom" constant="10" id="UwR-G1-0RX"/>
+                    <constraint firstItem="iF2-fB-sAA" firstAttribute="trailing" secondItem="NuZ-25-IdM" secondAttribute="trailing" id="VEp-VI-1IN"/>
+                    <constraint firstItem="46e-sV-wbu" firstAttribute="top" secondItem="ktG-si-VOM" secondAttribute="bottom" constant="10" id="XzQ-yk-YsN"/>
+                    <constraint firstItem="lJO-3z-4UX" firstAttribute="centerY" secondItem="uNQ-MI-M01" secondAttribute="centerY" id="Yz3-VP-DAG"/>
+                    <constraint firstItem="ktG-si-VOM" firstAttribute="leading" secondItem="oj2-BK-Gls" secondAttribute="leading" id="aeF-fL-JFn"/>
+                    <constraint firstItem="wiL-oY-aRQ" firstAttribute="top" secondItem="46e-sV-wbu" secondAttribute="top" id="bcV-j8-gOq"/>
+                    <constraint firstItem="iF2-fB-sAA" firstAttribute="centerY" secondItem="ktG-si-VOM" secondAttribute="centerY" id="dQw-4h-1en"/>
+                    <constraint firstItem="46e-sV-wbu" firstAttribute="leading" secondItem="ktG-si-VOM" secondAttribute="leading" id="e5Z-BK-Iz0"/>
+                    <constraint firstItem="oj2-BK-Gls" firstAttribute="top" secondItem="uNQ-MI-M01" secondAttribute="bottom" constant="10" id="gDE-VI-rC6"/>
+                    <constraint firstItem="uNQ-MI-M01" firstAttribute="leading" secondItem="yjS-pq-rl8" secondAttribute="trailing" constant="20" id="gze-ZA-Wyc"/>
+                    <constraint firstItem="NuZ-25-IdM" firstAttribute="leading" secondItem="oj2-BK-Gls" secondAttribute="trailing" constant="20" id="hKV-Np-Mk7"/>
+                    <constraint firstItem="iF2-fB-sAA" firstAttribute="leading" secondItem="NuZ-25-IdM" secondAttribute="leading" id="qCQ-HB-FdF"/>
+                    <constraint firstItem="ktG-si-VOM" firstAttribute="trailing" secondItem="oj2-BK-Gls" secondAttribute="trailing" id="rH4-0O-hZ2"/>
+                </constraints>
+            </tableViewCellContentView>
+            <viewLayoutGuide key="safeArea" id="njF-e1-oar"/>
+            <connections>
+                <outlet property="clearBtn" destination="DzC-ux-GDV" id="VXa-ML-8hc"/>
+                <outlet property="delayBtn" destination="iF2-fB-sAA" id="nv8-6l-liT"/>
+                <outlet property="delayTextField" destination="ktG-si-VOM" id="490-cV-5AC"/>
+                <outlet property="getBtn" destination="46e-sV-wbu" id="Jjp-tO-qY8"/>
+                <outlet property="onBtn" destination="lJO-3z-4UX" id="JoK-7b-stG"/>
+                <outlet property="sendCmdBtn" destination="NuZ-25-IdM" id="4FO-RQ-Reh"/>
+                <outlet property="sendCmdTextField" destination="oj2-BK-Gls" id="jg8-cm-QDt"/>
+                <outlet property="shareBtn" destination="wiL-oY-aRQ" id="shm-Id-qCM"/>
+                <outlet property="typeBtn" destination="uNQ-MI-M01" id="bc2-K3-I9U"/>
+            </connections>
+            <point key="canvasLocation" x="45.801526717557252" y="26.408450704225352"/>
+        </tableViewCell>
+    </objects>
+</document>

@@ -1,0 +1,10 @@
+framework module SifliAPI {
+  umbrella header "SifliAPI.h"
+  export *
+
+  module * { export * }
+}
+
+module SifliAPI.Swift {
+  header "SifliAPI-Swift.h"
+}

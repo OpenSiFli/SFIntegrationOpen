@@ -1,0 +1,236 @@
+// swift-interface-format-version: 1.0
+// swift-compiler-version: Apple Swift version 6.4.2 effective-5.10 (swiftlang-6.4.2.1.9 clang-2100.4.1.1)
+// swift-module-flags: -target arm64-apple-ios15.0 -enable-objc-interop -enable-library-evolution -language-mode 5 -O -enable-experimental-feature DebugDescriptionMacro -enable-bare-slash-regex -module-name QBleOTASDK
+// swift-module-flags-ignorable: -no-verify-emitted-module-interface -formal-cxx-interoperability-mode=off -interface-compiler-version 6.4.2
+import CoreBluetooth
+import Foundation
+@_exported import QBleOTASDK
+import Swift
+import UIKit
+import _Concurrency
+import _StringProcessing
+import _SwiftConcurrencyShims
+@objc public enum QErrorType : ObjectiveC::NSInteger {
+  case Unknown = 0
+  case Timeout
+  case Canceled
+  case Disconnected
+  case FailedToConnect
+  public init?(rawValue: ObjectiveC::NSInteger)
+  public typealias RawValue = ObjectiveC::NSInteger
+  public var rawValue: ObjectiveC::NSInteger {
+    get
+  }
+}
+@_inheritsConvenienceInitializers @objc public class QError : ObjectiveC::NSObject {
+  @objc public var errType: QBleOTASDK::QErrorType
+  @objc public var errInfo: Swift::String
+  @objc public var errCode: Swift::Int
+  @objc override dynamic public var description: Swift::String {
+    @objc get
+  }
+  @objc override dynamic public init()
+  @objc deinit
+}
+extension Foundation::NSData {
+  @objc override dynamic open var debugDescription: Swift::String {
+    @objc get
+  }
+}
+@objc public enum OTAErrorType : ObjectiveC::NSInteger {
+  case unknown = 0
+  case timeout = 1
+  case noConnection = 2
+  case canceled = 3
+  case disconnected = 4
+  case failedToConnect = 5
+  case invalidDataStruct = 6
+  case ImageStep_Prepare = 7
+  case ImageStep_Send = 8
+  case ImageStep_Retrans = 9
+  case illegal_operation = 10
+  public init?(rawValue: ObjectiveC::NSInteger)
+  public typealias RawValue = ObjectiveC::NSInteger
+  public var rawValue: ObjectiveC::NSInteger {
+    get
+  }
+}
+@objc @_hasMissingDesignatedInitializers public class QOTAErrObjectImageSend : ObjectiveC::NSObject {
+  @objc final public let failureImageID: QBleOTASDK::DFUImageID
+  @objc final public let failureAtSliceIndex: Swift::Int
+  @objc deinit
+}
+@objc @_inheritsConvenienceInitializers public class OTAError : ObjectiveC::NSObject {
+  @objc public var errType: QBleOTASDK::OTAErrorType
+  @objc public var errInfo: Swift::String
+  @objc public var object: Any?
+  @objc override dynamic public var description: Swift::String {
+    @objc get
+  }
+  @objc override dynamic public init()
+  @objc deinit
+}
+@_hasMissingDesignatedInitializers public class QDataTools {
+  public static func SplitData(data: Foundation::Data, upperlimit: Swift::Int) -> Swift::Array<Foundation::Data>
+  public static func Reverse(srcData: Foundation::Data) -> Foundation::Data
+  @objc deinit
+}
+@objc @_hasMissingDesignatedInitializers public class QBlePack : ObjectiveC::NSObject {
+  public func marshal() -> Foundation::Data
+  @objc override dynamic public var description: Swift::String {
+    @objc get
+  }
+  @objc deinit
+}
+@objc @_inheritsConvenienceInitializers public class QLogModel : ObjectiveC::NSObject {
+  @objc public var modulName: Swift::String
+  @objc public var time: Swift::Double
+  @objc public var fileName: Swift::String
+  @objc public var funcName: Swift::String
+  @objc public var lineNum: Swift::Int
+  @objc public var message: Any?
+  @objc public func formattedTime() -> Swift::String
+  @objc override dynamic public init()
+  @objc deinit
+}
+@objc public protocol QBleLogManagerDelegate : ObjectiveC::NSObjectProtocol {
+  @objc func bleLogManager(manager: QBleOTASDK::QBleLogManager, logModel: QBleOTASDK::QLogModel)
+}
+@objc @_inheritsConvenienceInitializers @_hasMissingDesignatedInitializers public class QBleLogManager : ObjectiveC::NSObject {
+  @objc public static let share: QBleOTASDK::QBleLogManager
+  @objc public var openLog: Swift::Bool
+  @objc weak public var delegate: (any QBleOTASDK::QBleLogManagerDelegate)?
+  @objc deinit
+}
+@objc public enum DFUInitStep : ObjectiveC::NSInteger {
+  case scanDevice = 1
+  case connectSuccess = 2
+  case sendDFUInit = 3
+  case receivedDFUInitRsp = 4
+  case sendDFUComplete = 5
+  case rebooting = 6
+  public init?(rawValue: ObjectiveC::NSInteger)
+  public typealias RawValue = ObjectiveC::NSInteger
+  public var rawValue: ObjectiveC::NSInteger {
+    get
+  }
+}
+@objc public enum DFUResumeStep : ObjectiveC::NSInteger {
+  case scanDevice = 1
+  case connectSuccess = 2
+  case sendDFUResume = 3
+  case receivedDFUResumeRsp = 4
+  case sendDFUResumeComplete = 5
+  case rebooting = 6
+  public init?(rawValue: ObjectiveC::NSInteger)
+  public typealias RawValue = ObjectiveC::NSInteger
+  public var rawValue: ObjectiveC::NSInteger {
+    get
+  }
+}
+@_hasMissingDesignatedInitializers @objc public class QContinueInfos : ObjectiveC::NSObject {
+  final public let imageID: QBleOTASDK::DFUImageID
+  final public let completedCount: Swift::Int
+  final public let numOfRsp: Swift::UInt8
+  @objc override dynamic public var description: Swift::String {
+    @objc get
+  }
+  @objc deinit
+}
+@_hasMissingDesignatedInitializers @objc public class QResumeResult : ObjectiveC::NSObject {
+  final public let shouldRestart: Swift::Bool
+  final public let continueInfos: QBleOTASDK::QContinueInfos?
+  @objc override dynamic public var description: Swift::String {
+    @objc get
+  }
+  @objc deinit
+}
+@objc public protocol QBleOTAManagerDelegate {
+  @objc func bleOTAManager(manager: QBleOTASDK::QBleOTAManager, didUpdateState state: CoreBluetooth::CBManagerState)
+}
+@objc public protocol QBleOTAManagerDFUInitDelegate {
+  @objc func bleOTAManager(manager: QBleOTASDK::QBleOTAManager, DFUInit step: QBleOTASDK::DFUInitStep, des: Swift::String)
+  @objc func bleOTAManager(manager: QBleOTASDK::QBleOTAManager, DFUInitComplete error: QBleOTASDK::OTAError?)
+}
+@objc public protocol QBleOTAManagerDFUResumeDelegate {
+  @objc func bleOTAManager(manager: QBleOTASDK::QBleOTAManager, DFUResume step: QBleOTASDK::DFUResumeStep, des: Swift::String)
+  @objc func bleOTAManager(manager: QBleOTASDK::QBleOTAManager, DFUResumeComplete result: QBleOTASDK::QResumeResult?, error: QBleOTASDK::OTAError?)
+}
+@objc public protocol QBleOTAManagerDFUImageDelegate {
+  @objc func bleOTAManager(manager: QBleOTASDK::QBleOTAManager, DFUImageWillStart withImageID: QBleOTASDK::DFUImageID)
+  @objc func bleOTAManager(manager: QBleOTASDK::QBleOTAManager, DFUImage progress: Swift::Int)
+  @objc func bleOTAManager(manager: QBleOTASDK::QBleOTAManager, DFUImageExtraStatus statusDes: Swift::String)
+  @objc func bleOTAManager(manager: QBleOTASDK::QBleOTAManager, DFUImageComplete error: QBleOTASDK::OTAError?)
+}
+@objc public enum DFUImageID : Swift::UInt8 {
+  case HCPU = 0
+  case LCPU = 1
+  case PATCH = 2
+  case RES = 3
+  case FONT_OR_MAX = 4
+  case EX = 5
+  case OTA_MANAGER = 6
+  case TINY_FONT = 7
+  case NONE = 0xff
+  public init?(rawValue: Swift::UInt8)
+  public typealias RawValue = Swift::UInt8
+  public var rawValue: Swift::UInt8 {
+    get
+  }
+}
+@objc public class QDFUImageFile : ObjectiveC::NSObject {
+  @objc final public let imageID: QBleOTASDK::DFUImageID
+  @objc final public let file: Foundation::Data
+  @objc public var sliceCount: Swift::Int {
+    @objc get
+  }
+  @objc public init(imageID: QBleOTASDK::DFUImageID, file: Foundation::Data)
+  @objc override dynamic public var description: Swift::String {
+    @objc get
+  }
+  @objc deinit
+}
+@objc public enum DFUMode : ObjectiveC::NSInteger {
+  case normal = 1
+  case normal_force = 2
+  case resume = 3
+  public init?(rawValue: ObjectiveC::NSInteger)
+  public typealias RawValue = ObjectiveC::NSInteger
+  public var rawValue: ObjectiveC::NSInteger {
+    get
+  }
+}
+@objc @_inheritsConvenienceInitializers @_hasMissingDesignatedInitializers public class QBleOTAManager : ObjectiveC::NSObject {
+  @objc public static let share: QBleOTASDK::QBleOTAManager
+  @objc weak public var delegate: (any QBleOTASDK::QBleOTAManagerDelegate)?
+  @objc weak public var dfuInitDelegate: (any QBleOTASDK::QBleOTAManagerDFUInitDelegate)?
+  @objc weak public var dfuResumeDelegate: (any QBleOTASDK::QBleOTAManagerDFUResumeDelegate)?
+  @objc weak public var dfuImageDelegate: (any QBleOTASDK::QBleOTAManagerDFUImageDelegate)?
+  public var isBusy: Swift::Bool {
+    get
+  }
+  @objc public func retrieveConnectedPeripheral() -> [CoreBluetooth::CBPeripheral]
+  @objc public func stop()
+  @objc public func startOTAOnlyDFUInit(targetDevIdentifierString: Swift::String, initFile: Foundation::Data, force: Swift::Bool = false)
+  @objc public func startOTAOnlyDFUResume(targetDevIdentifierString: Swift::String, initFile: Foundation::Data)
+  @objc public func startOTAOnlyDFUImage(targetDevIdentifierString: Swift::String, imgFiles: [QBleOTASDK::QDFUImageFile], frequency: Swift::UInt8 = 5, timeInterval: Swift::Double = 0.02, continueImageID: QBleOTASDK::DFUImageID = DFUImageID.NONE, completedCount: Swift::Int = 0)
+  @objc deinit
+}
+extension QBleOTASDK::QErrorType : Swift::Equatable {}
+extension QBleOTASDK::QErrorType : Swift::Hashable {}
+extension QBleOTASDK::QErrorType : Swift::RawRepresentable {}
+extension QBleOTASDK::OTAErrorType : Swift::Equatable {}
+extension QBleOTASDK::OTAErrorType : Swift::Hashable {}
+extension QBleOTASDK::OTAErrorType : Swift::RawRepresentable {}
+extension QBleOTASDK::DFUInitStep : Swift::Equatable {}
+extension QBleOTASDK::DFUInitStep : Swift::Hashable {}
+extension QBleOTASDK::DFUInitStep : Swift::RawRepresentable {}
+extension QBleOTASDK::DFUResumeStep : Swift::Equatable {}
+extension QBleOTASDK::DFUResumeStep : Swift::Hashable {}
+extension QBleOTASDK::DFUResumeStep : Swift::RawRepresentable {}
+extension QBleOTASDK::DFUImageID : Swift::Equatable {}
+extension QBleOTASDK::DFUImageID : Swift::Hashable {}
+extension QBleOTASDK::DFUImageID : Swift::RawRepresentable {}
+extension QBleOTASDK::DFUMode : Swift::Equatable {}
+extension QBleOTASDK::DFUMode : Swift::Hashable {}
+extension QBleOTASDK::DFUMode : Swift::RawRepresentable {}

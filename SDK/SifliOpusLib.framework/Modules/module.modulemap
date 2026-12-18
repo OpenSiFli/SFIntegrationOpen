@@ -1,0 +1,6 @@
+framework module SifliOpusLib {
+  umbrella header "SifliOpusLib.h"
+  export *
+
+  module * { export * }
+}

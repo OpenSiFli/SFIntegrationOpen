@@ -1,0 +1,33 @@
+{
+    "out_ER_IROM1.bin": {
+        "id": 0
+    },
+    "out_ER_IROM2.bin": {
+        "id": 3,
+        "addr": "0x628a0000"
+    },
+    "out_ER_IROM3.bin": {
+        "id": 4,
+        "addr": "0x630a0000"
+    },
+    "out_ER_IROM6.bin": {
+        "id": 5,
+        "addr": "0x632a0000"
+    },
+    "out_ring.bin": {
+        "id": 6,
+        "addr": "0x63320000"
+    },
+    "out_root.bin": {
+        "id": 7,
+        "addr": "0x63d60000"
+    },
+    "out_music.bin": {
+        "id": 8,
+        "addr": "0x65620000"
+    },
+    "out_nvm.bin": {
+        "id": 10,
+        "addr": "0x65c00000"
+    }
+}

@@ -1,0 +1,93 @@
+PODS:
+  - Alamofire (5.9.0)
+  - BRPickerView (2.9.9):
+    - BRPickerView/All (= 2.9.9)
+  - BRPickerView/All (2.9.9):
+    - BRPickerView/Default
+    - BRPickerView/Deprecated
+  - BRPickerView/Core (2.9.9)
+  - BRPickerView/DatePicker (2.9.9):
+    - BRPickerView/Core
+  - BRPickerView/Default (2.9.9):
+    - BRPickerView/DatePicker
+    - BRPickerView/TextPicker
+  - BRPickerView/Deprecated (2.9.9):
+    - BRPickerView/Core
+    - BRPickerView/Deprecated/AddressPickerView (= 2.9.9)
+    - BRPickerView/Deprecated/Base (= 2.9.9)
+    - BRPickerView/Deprecated/StringPickerView (= 2.9.9)
+  - BRPickerView/Deprecated/AddressPickerView (2.9.9):
+    - BRPickerView/Core
+    - BRPickerView/Deprecated/Base
+  - BRPickerView/Deprecated/Base (2.9.9):
+    - BRPickerView/Core
+  - BRPickerView/Deprecated/StringPickerView (2.9.9):
+    - BRPickerView/Core
+    - BRPickerView/Deprecated/Base
+  - BRPickerView/TextPicker (2.9.9):
+    - BRPickerView/Core
+  - Bugly (2.5.93)
+  - CocoaAsyncSocket (7.6.5)
+  - HandyJSON (5.0.2)
+  - HMSegmentedControl (1.5.6)
+  - IQKeyboardManagerSwift (6.5.11)
+  - Regift (1.5.0)
+  - SnapKit (5.6.0)
+  - SwiftProtobuf (1.41.0)
+  - Tiercel (3.2.5)
+  - TZImagePickerController (3.8.3):
+    - TZImagePickerController/Basic (= 3.8.3)
+    - TZImagePickerController/Location (= 3.8.3)
+  - TZImagePickerController/Basic (3.8.3)
+  - TZImagePickerController/Location (3.8.3)
+  - Zip (2.1.2)
+
+DEPENDENCIES:
+  - Alamofire (~> 5.9.0)
+  - BRPickerView
+  - Bugly
+  - CocoaAsyncSocket
+  - HandyJSON
+  - HMSegmentedControl
+  - IQKeyboardManagerSwift
+  - Regift
+  - SnapKit (~> 5.6.0)
+  - SwiftProtobuf (= 1.41.0)
+  - Tiercel
+  - TZImagePickerController
+  - Zip (~> 2.1)
+
+SPEC REPOS:
+  trunk:
+    - Alamofire
+    - BRPickerView
+    - Bugly
+    - CocoaAsyncSocket
+    - HandyJSON
+    - HMSegmentedControl
+    - IQKeyboardManagerSwift
+    - Regift
+    - SnapKit
+    - SwiftProtobuf
+    - Tiercel
+    - TZImagePickerController
+    - Zip
+
+SPEC CHECKSUMS:
+  Alamofire: 02b772c9910e8eba1a079227c32fbd9e46c90a24
+  BRPickerView: 84b2effb81f3b9ebd27f1d31de867ae0b37024f7
+  Bugly: b8715e6ec4004b7f7fbffab0643ba80545aee3da
+  CocoaAsyncSocket: 065fd1e645c7abab64f7a6a2007a48038fdc6a99
+  HandyJSON: 9e4e236f5d2dbefad5155a77417bbea438201c03
+  HMSegmentedControl: 34c1f54d822d8308e7b24f5d901ec674dfa31352
+  IQKeyboardManagerSwift: c7955c0bdbf7b2eb29bb7daaa44e3d90f55a9a85
+  Regift: d097afd401021f4f42b102ee125ceeb125a38caf
+  SnapKit: e01d52ebb8ddbc333eefe2132acf85c8227d9c25
+  SwiftProtobuf: d97cd348d74f50baa3770e19f713f883dd0e66d0
+  Tiercel: c0a73f876a72800333b15f4e7e48791f4ad21e90
+  TZImagePickerController: e9909edbadf7381140efc5b5c9f5bdbfd630f7d4
+  Zip: b3fef584b147b6e582b2256a9815c897d60ddc67
+
+PODFILE CHECKSUM: 1f83ba79abf0988f3927449f4835890f705d57f3
+
+COCOAPODS: 1.16.2

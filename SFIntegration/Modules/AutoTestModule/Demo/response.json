@@ -1,0 +1,23 @@
+{
+    "taskId":"xxxxx",//主控端生成的任务id
+    "state":"success",//success,fail,cancel,runing,none
+    "msg":"",
+    "error":"",
+    "devCode":0,//设备错误码
+    "logUrl":"http://xxxx/{taskId}_log.txt"
+}
+
+
+{
+    "type":"query_state"
+}
+
+{
+    "type":"stop_all"
+}
+
+{
+    "state":"success",//success,fail
+    "msg":"",
+    "error":""
+}

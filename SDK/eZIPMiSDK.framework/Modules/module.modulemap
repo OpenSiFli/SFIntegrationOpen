@@ -1,0 +1,13 @@
+//
+//  module.map.modulemap
+//  eZIPMiSDK
+//
+//  Created by Sean on 2024/10/29.
+//
+
+framework module eZIPMiSDK {
+umbrella header "eZIPMiSDK.h"
+
+export *
+module * { export * }
+}

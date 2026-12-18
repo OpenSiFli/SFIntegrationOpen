@@ -1,0 +1,10 @@
+framework module QBleOTASDK {
+  umbrella header "QBleOTASDK.h"
+  export *
+
+  module * { export * }
+}
+
+module QBleOTASDK.Swift {
+  header "QBleOTASDK-Swift.h"
+}

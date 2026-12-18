@@ -1,0 +1,1671 @@
+{
+  "ABIRoot": {
+    "kind": "Root",
+    "name": "SifliOpenSpeechSDK",
+    "printedName": "SifliOpenSpeechSDK",
+    "children": [
+      {
+        "kind": "Import",
+        "name": "SwiftProtobuf",
+        "printedName": "SwiftProtobuf",
+        "declKind": "Import",
+        "moduleName": "SifliOpenSpeechSDK",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "SifliOpenSpeechSDK"
+      },
+      {
+        "kind": "Import",
+        "name": "SwiftProtobuf",
+        "printedName": "SwiftProtobuf",
+        "declKind": "Import",
+        "moduleName": "SifliOpenSpeechSDK"
+      },
+      {
+        "kind": "Import",
+        "name": "SwiftProtobuf",
+        "printedName": "SwiftProtobuf",
+        "declKind": "Import",
+        "moduleName": "SifliOpenSpeechSDK",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "SifliOpenSpeechSDK",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "SwiftProtobuf",
+        "printedName": "SwiftProtobuf",
+        "declKind": "Import",
+        "moduleName": "SifliOpenSpeechSDK"
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "SifliOpenSpeechManager",
+        "printedName": "SifliOpenSpeechManager",
+        "children": [
+          {
+            "kind": "Var",
+            "name": "shared",
+            "printedName": "shared",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "SifliOpenSpeechManager",
+                "printedName": "SifliOpenSpeechSDK.SifliOpenSpeechManager",
+                "usr": "c:@M@SifliOpenSpeechSDK@objc(cs)SifliOpenSpeechManager"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:18SifliOpenSpeechSDK0abC7ManagerC6sharedACvpZ",
+            "mangledName": "$s18SifliOpenSpeechSDK0abC7ManagerC6sharedACvpZ",
+            "moduleName": "SifliOpenSpeechSDK",
+            "static": true,
+            "declAttributes": [
+              "HasInitialValue",
+              "Final",
+              "HasStorage",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "SifliOpenSpeechManager",
+                    "printedName": "SifliOpenSpeechSDK.SifliOpenSpeechManager",
+                    "usr": "c:@M@SifliOpenSpeechSDK@objc(cs)SifliOpenSpeechManager"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:18SifliOpenSpeechSDK0abC7ManagerC6sharedACvgZ",
+                "mangledName": "$s18SifliOpenSpeechSDK0abC7ManagerC6sharedACvgZ",
+                "moduleName": "SifliOpenSpeechSDK",
+                "static": true,
+                "implicit": true,
+                "declAttributes": [
+                  "Final"
+                ],
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "delegate",
+            "printedName": "delegate",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "WeakStorage",
+                "printedName": "(any SifliOpenSpeechSDK.SifliOpenSpeechManagerDelegate)?"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:18SifliOpenSpeechSDK0abC7ManagerC8delegateAA0abcE8Delegate_pSgvp",
+            "mangledName": "$s18SifliOpenSpeechSDK0abC7ManagerC8delegateAA0abcE8Delegate_pSgvp",
+            "moduleName": "SifliOpenSpeechSDK",
+            "declAttributes": [
+              "HasInitialValue",
+              "HasStorage",
+              "ReferenceOwnership",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "ownership": 1,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "(any SifliOpenSpeechSDK.SifliOpenSpeechManagerDelegate)?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "SifliOpenSpeechManagerDelegate",
+                        "printedName": "any SifliOpenSpeechSDK.SifliOpenSpeechManagerDelegate",
+                        "usr": "c:@M@SifliOpenSpeechSDK@objc(pl)SifliOpenSpeechManagerDelegate"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:18SifliOpenSpeechSDK0abC7ManagerC8delegateAA0abcE8Delegate_pSgvg",
+                "mangledName": "$s18SifliOpenSpeechSDK0abC7ManagerC8delegateAA0abcE8Delegate_pSgvg",
+                "moduleName": "SifliOpenSpeechSDK",
+                "implicit": true,
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "(any SifliOpenSpeechSDK.SifliOpenSpeechManagerDelegate)?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "SifliOpenSpeechManagerDelegate",
+                        "printedName": "any SifliOpenSpeechSDK.SifliOpenSpeechManagerDelegate",
+                        "usr": "c:@M@SifliOpenSpeechSDK@objc(pl)SifliOpenSpeechManagerDelegate"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:18SifliOpenSpeechSDK0abC7ManagerC8delegateAA0abcE8Delegate_pSgvs",
+                "mangledName": "$s18SifliOpenSpeechSDK0abC7ManagerC8delegateAA0abcE8Delegate_pSgvs",
+                "moduleName": "SifliOpenSpeechSDK",
+                "implicit": true,
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:18SifliOpenSpeechSDK0abC7ManagerC8delegateAA0abcE8Delegate_pSgvM",
+                "mangledName": "$s18SifliOpenSpeechSDK0abC7ManagerC8delegateAA0abcE8Delegate_pSgvM",
+                "moduleName": "SifliOpenSpeechSDK",
+                "implicit": true,
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
+            "kind": "Function",
+            "name": "setApiKey",
+            "printedName": "setApiKey(_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:18SifliOpenSpeechSDK0abC7ManagerC9setApiKeyyySSF",
+            "mangledName": "$s18SifliOpenSpeechSDK0abC7ManagerC9setApiKeyyySSF",
+            "moduleName": "SifliOpenSpeechSDK",
+            "declAttributes": [
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "setLanguages",
+            "printedName": "setLanguages(sourceLang:targetLang:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:18SifliOpenSpeechSDK0abC7ManagerC12setLanguages10sourceLang06targetI0ySS_SStF",
+            "mangledName": "$s18SifliOpenSpeechSDK0abC7ManagerC12setLanguages10sourceLang06targetI0ySS_SStF",
+            "moduleName": "SifliOpenSpeechSDK",
+            "declAttributes": [
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "setMode",
+            "printedName": "setMode(_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:18SifliOpenSpeechSDK0abC7ManagerC7setModeyySSF",
+            "mangledName": "$s18SifliOpenSpeechSDK0abC7ManagerC7setModeyySSF",
+            "moduleName": "SifliOpenSpeechSDK",
+            "declAttributes": [
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "setTargetAudioFormat",
+            "printedName": "setTargetAudioFormat(_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:18SifliOpenSpeechSDK0abC7ManagerC20setTargetAudioFormatyySSF",
+            "mangledName": "$s18SifliOpenSpeechSDK0abC7ManagerC20setTargetAudioFormatyySSF",
+            "moduleName": "SifliOpenSpeechSDK",
+            "declAttributes": [
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "setSpeakerId",
+            "printedName": "setSpeakerId(_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:18SifliOpenSpeechSDK0abC7ManagerC12setSpeakerIdyySSSgF",
+            "mangledName": "$s18SifliOpenSpeechSDK0abC7ManagerC12setSpeakerIdyySSSgF",
+            "moduleName": "SifliOpenSpeechSDK",
+            "declAttributes": [
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "startSession",
+            "printedName": "startSession()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:18SifliOpenSpeechSDK0abC7ManagerC12startSessionSbyF",
+            "mangledName": "$s18SifliOpenSpeechSDK0abC7ManagerC12startSessionSbyF",
+            "moduleName": "SifliOpenSpeechSDK",
+            "declAttributes": [
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "pushPcm",
+            "printedName": "pushPcm(_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Data",
+                "printedName": "Foundation.Data",
+                "usr": "s:10Foundation4DataV"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:18SifliOpenSpeechSDK0abC7ManagerC7pushPcmyy10Foundation4DataVF",
+            "mangledName": "$s18SifliOpenSpeechSDK0abC7ManagerC7pushPcmyy10Foundation4DataVF",
+            "moduleName": "SifliOpenSpeechSDK",
+            "declAttributes": [
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "finishSession",
+            "printedName": "finishSession()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:18SifliOpenSpeechSDK0abC7ManagerC13finishSessionyyF",
+            "mangledName": "$s18SifliOpenSpeechSDK0abC7ManagerC13finishSessionyyF",
+            "moduleName": "SifliOpenSpeechSDK",
+            "declAttributes": [
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "release",
+            "printedName": "release()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:18SifliOpenSpeechSDK0abC7ManagerC7releaseyyF",
+            "mangledName": "$s18SifliOpenSpeechSDK0abC7ManagerC7releaseyyF",
+            "moduleName": "SifliOpenSpeechSDK",
+            "declAttributes": [
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "urlSession",
+            "printedName": "urlSession(_:webSocketTask:didOpenWithProtocol:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "URLSession",
+                "printedName": "Foundation.URLSession",
+                "usr": "c:objc(cs)NSURLSession"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "URLSessionWebSocketTask",
+                "printedName": "Foundation.URLSessionWebSocketTask",
+                "usr": "c:objc(cs)NSURLSessionWebSocketTask"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@CM@SifliOpenSpeechSDK@objc(cs)SifliOpenSpeechManager(im)URLSession:webSocketTask:didOpenWithProtocol:",
+            "mangledName": "$s18SifliOpenSpeechSDK0abC7ManagerC10urlSession_13webSocketTask03didB12WithProtocolySo12NSURLSessionC_So0n3WebiJ0CSSSgtF",
+            "moduleName": "SifliOpenSpeechSDK",
+            "objc_name": "URLSession:webSocketTask:didOpenWithProtocol:",
+            "declAttributes": [
+              "Dynamic",
+              "ObjC",
+              "AccessControl"
+            ],
+            "isFromExtension": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "urlSession",
+            "printedName": "urlSession(_:webSocketTask:didCloseWith:reason:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "URLSession",
+                "printedName": "Foundation.URLSession",
+                "usr": "c:objc(cs)NSURLSession"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "URLSessionWebSocketTask",
+                "printedName": "Foundation.URLSessionWebSocketTask",
+                "usr": "c:objc(cs)NSURLSessionWebSocketTask"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "CloseCode",
+                "printedName": "Foundation.URLSessionWebSocketTask.CloseCode",
+                "usr": "c:@E@NSURLSessionWebSocketCloseCode"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Foundation.Data?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Data",
+                    "printedName": "Foundation.Data",
+                    "usr": "s:10Foundation4DataV"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@CM@SifliOpenSpeechSDK@objc(cs)SifliOpenSpeechManager(im)URLSession:webSocketTask:didCloseWithCode:reason:",
+            "mangledName": "$s18SifliOpenSpeechSDK0abC7ManagerC10urlSession_13webSocketTask12didCloseWith6reasonySo12NSURLSessionC_So0o3WebiJ0CSo0opiL4CodeV10Foundation4DataVSgtF",
+            "moduleName": "SifliOpenSpeechSDK",
+            "objc_name": "URLSession:webSocketTask:didCloseWithCode:reason:",
+            "declAttributes": [
+              "Dynamic",
+              "ObjC",
+              "AccessControl"
+            ],
+            "isFromExtension": true,
+            "funcSelfKind": "NonMutating"
+          }
+        ],
+        "declKind": "Class",
+        "usr": "c:@M@SifliOpenSpeechSDK@objc(cs)SifliOpenSpeechManager",
+        "mangledName": "$s18SifliOpenSpeechSDK0abC7ManagerC",
+        "moduleName": "SifliOpenSpeechSDK",
+        "declAttributes": [
+          "AccessControl",
+          "ObjC"
+        ],
+        "superclassUsr": "c:objc(cs)NSObject",
+        "hasMissingDesignatedInitializers": true,
+        "inheritsConvenienceInitializers": true,
+        "superclassNames": [
+          "ObjectiveC.NSObject"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "_KeyValueCodingAndObserving",
+            "printedName": "_KeyValueCodingAndObserving",
+            "usr": "s:10Foundation27_KeyValueCodingAndObservingP",
+            "mangledName": "$s10Foundation27_KeyValueCodingAndObservingP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "_KeyValueCodingAndObservingPublishing",
+            "printedName": "_KeyValueCodingAndObservingPublishing",
+            "usr": "s:10Foundation37_KeyValueCodingAndObservingPublishingP",
+            "mangledName": "$s10Foundation37_KeyValueCodingAndObservingPublishingP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CVarArg",
+            "printedName": "CVarArg",
+            "usr": "s:s7CVarArgP",
+            "mangledName": "$ss7CVarArgP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomDebugStringConvertible",
+            "printedName": "CustomDebugStringConvertible",
+            "usr": "s:s28CustomDebugStringConvertibleP",
+            "mangledName": "$ss28CustomDebugStringConvertibleP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomStringConvertible",
+            "printedName": "CustomStringConvertible",
+            "usr": "s:s23CustomStringConvertibleP",
+            "mangledName": "$ss23CustomStringConvertibleP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Hashable",
+            "printedName": "Hashable",
+            "usr": "s:SH",
+            "mangledName": "$sSH"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Sendable",
+            "printedName": "Sendable",
+            "usr": "s:s8SendableP",
+            "mangledName": "$ss8SendableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "SendableMetatype",
+            "printedName": "SendableMetatype",
+            "usr": "s:s16SendableMetatypeP",
+            "mangledName": "$ss16SendableMetatypeP"
+          }
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "SifliOpenSpeechSDK"
+      },
+      {
+        "kind": "Import",
+        "name": "SwiftProtobuf",
+        "printedName": "SwiftProtobuf",
+        "declKind": "Import",
+        "moduleName": "SifliOpenSpeechSDK"
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "SifliOpenSpeechSDK",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "SifliOpenSpeechSDK"
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "SifliOpenSpeechManagerDelegate",
+        "printedName": "SifliOpenSpeechManagerDelegate",
+        "children": [
+          {
+            "kind": "Function",
+            "name": "onSessionStarted",
+            "printedName": "onSessionStarted(_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@M@SifliOpenSpeechSDK@objc(pl)SifliOpenSpeechManagerDelegate(im)onSessionStarted:",
+            "mangledName": "$s18SifliOpenSpeechSDK0abC15ManagerDelegateP16onSessionStartedyySSF",
+            "moduleName": "SifliOpenSpeechSDK",
+            "genericSig": "<τ_0_0 where τ_0_0 : SifliOpenSpeechSDK.SifliOpenSpeechManagerDelegate>",
+            "sugared_genericSig": "<Self where Self : SifliOpenSpeechSDK.SifliOpenSpeechManagerDelegate>",
+            "protocolReq": true,
+            "declAttributes": [
+              "RawDocComment",
+              "ObjC"
+            ],
+            "reqNewWitnessTableEntry": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "onSourceText",
+            "printedName": "onSourceText(_:eventCode:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Int",
+                "printedName": "Swift.Int",
+                "usr": "s:Si"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@M@SifliOpenSpeechSDK@objc(pl)SifliOpenSpeechManagerDelegate(im)onSourceText:eventCode:",
+            "mangledName": "$s18SifliOpenSpeechSDK0abC15ManagerDelegateP12onSourceText_9eventCodeySS_SitF",
+            "moduleName": "SifliOpenSpeechSDK",
+            "genericSig": "<τ_0_0 where τ_0_0 : SifliOpenSpeechSDK.SifliOpenSpeechManagerDelegate>",
+            "sugared_genericSig": "<Self where Self : SifliOpenSpeechSDK.SifliOpenSpeechManagerDelegate>",
+            "protocolReq": true,
+            "declAttributes": [
+              "RawDocComment",
+              "ObjC"
+            ],
+            "reqNewWitnessTableEntry": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "onTranslationText",
+            "printedName": "onTranslationText(_:eventCode:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Int",
+                "printedName": "Swift.Int",
+                "usr": "s:Si"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@M@SifliOpenSpeechSDK@objc(pl)SifliOpenSpeechManagerDelegate(im)onTranslationText:eventCode:",
+            "mangledName": "$s18SifliOpenSpeechSDK0abC15ManagerDelegateP17onTranslationText_9eventCodeySS_SitF",
+            "moduleName": "SifliOpenSpeechSDK",
+            "genericSig": "<τ_0_0 where τ_0_0 : SifliOpenSpeechSDK.SifliOpenSpeechManagerDelegate>",
+            "sugared_genericSig": "<Self where Self : SifliOpenSpeechSDK.SifliOpenSpeechManagerDelegate>",
+            "protocolReq": true,
+            "declAttributes": [
+              "RawDocComment",
+              "ObjC"
+            ],
+            "reqNewWitnessTableEntry": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "onTtsAudio",
+            "printedName": "onTtsAudio(_:eventCode:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Data",
+                "printedName": "Foundation.Data",
+                "usr": "s:10Foundation4DataV"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Int",
+                "printedName": "Swift.Int",
+                "usr": "s:Si"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@M@SifliOpenSpeechSDK@objc(pl)SifliOpenSpeechManagerDelegate(im)onTtsAudio:eventCode:",
+            "mangledName": "$s18SifliOpenSpeechSDK0abC15ManagerDelegateP10onTtsAudio_9eventCodey10Foundation4DataV_SitF",
+            "moduleName": "SifliOpenSpeechSDK",
+            "genericSig": "<τ_0_0 where τ_0_0 : SifliOpenSpeechSDK.SifliOpenSpeechManagerDelegate>",
+            "sugared_genericSig": "<Self where Self : SifliOpenSpeechSDK.SifliOpenSpeechManagerDelegate>",
+            "protocolReq": true,
+            "declAttributes": [
+              "RawDocComment",
+              "ObjC"
+            ],
+            "reqNewWitnessTableEntry": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "onSessionFinished",
+            "printedName": "onSessionFinished()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@M@SifliOpenSpeechSDK@objc(pl)SifliOpenSpeechManagerDelegate(im)onSessionFinished",
+            "mangledName": "$s18SifliOpenSpeechSDK0abC15ManagerDelegateP17onSessionFinishedyyF",
+            "moduleName": "SifliOpenSpeechSDK",
+            "genericSig": "<τ_0_0 where τ_0_0 : SifliOpenSpeechSDK.SifliOpenSpeechManagerDelegate>",
+            "sugared_genericSig": "<Self where Self : SifliOpenSpeechSDK.SifliOpenSpeechManagerDelegate>",
+            "protocolReq": true,
+            "declAttributes": [
+              "RawDocComment",
+              "ObjC"
+            ],
+            "reqNewWitnessTableEntry": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "onError",
+            "printedName": "onError(_:message:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Int",
+                "printedName": "Swift.Int",
+                "usr": "s:Si"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@M@SifliOpenSpeechSDK@objc(pl)SifliOpenSpeechManagerDelegate(im)onError:message:",
+            "mangledName": "$s18SifliOpenSpeechSDK0abC15ManagerDelegateP7onError_7messageySi_SStF",
+            "moduleName": "SifliOpenSpeechSDK",
+            "genericSig": "<τ_0_0 where τ_0_0 : SifliOpenSpeechSDK.SifliOpenSpeechManagerDelegate>",
+            "sugared_genericSig": "<Self where Self : SifliOpenSpeechSDK.SifliOpenSpeechManagerDelegate>",
+            "protocolReq": true,
+            "declAttributes": [
+              "RawDocComment",
+              "ObjC"
+            ],
+            "reqNewWitnessTableEntry": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "onLog",
+            "printedName": "onLog(_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@M@SifliOpenSpeechSDK@objc(pl)SifliOpenSpeechManagerDelegate(im)onLog:",
+            "mangledName": "$s18SifliOpenSpeechSDK0abC15ManagerDelegateP5onLogyySSF",
+            "moduleName": "SifliOpenSpeechSDK",
+            "genericSig": "<τ_0_0 where τ_0_0 : SifliOpenSpeechSDK.SifliOpenSpeechManagerDelegate>",
+            "sugared_genericSig": "<Self where Self : SifliOpenSpeechSDK.SifliOpenSpeechManagerDelegate>",
+            "protocolReq": true,
+            "declAttributes": [
+              "RawDocComment",
+              "ObjC"
+            ],
+            "reqNewWitnessTableEntry": true,
+            "funcSelfKind": "NonMutating"
+          }
+        ],
+        "declKind": "Protocol",
+        "usr": "c:@M@SifliOpenSpeechSDK@objc(pl)SifliOpenSpeechManagerDelegate",
+        "mangledName": "$s18SifliOpenSpeechSDK0abC15ManagerDelegateP",
+        "moduleName": "SifliOpenSpeechSDK",
+        "genericSig": "<τ_0_0 : ObjectiveC.NSObjectProtocol>",
+        "sugared_genericSig": "<Self : ObjectiveC.NSObjectProtocol>",
+        "declAttributes": [
+          "AccessControl",
+          "ObjC"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          }
+        ]
+      }
+    ],
+    "json_format_version": 8
+  },
+  "ConstValues": [
+    {
+      "filePath": "\/Users\/Zhuanz\/hecq\/mac2018\/Sifli\/SFIntegrationWorkspace\/SifliOpenSpeechSDK\/SifliOpenSpeechSDK\/proto\/output\/common\/rpcmeta.pb.swift",
+      "kind": "IntegerLiteral",
+      "offset": 2859,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/Zhuanz\/hecq\/mac2018\/Sifli\/SFIntegrationWorkspace\/SifliOpenSpeechSDK\/SifliOpenSpeechSDK\/proto\/output\/common\/rpcmeta.pb.swift",
+      "kind": "IntegerLiteral",
+      "offset": 3661,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/Zhuanz\/hecq\/mac2018\/Sifli\/SFIntegrationWorkspace\/SifliOpenSpeechSDK\/SifliOpenSpeechSDK\/proto\/output\/common\/rpcmeta.pb.swift",
+      "kind": "Array",
+      "offset": 4193,
+      "length": 2,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/Zhuanz\/hecq\/mac2018\/Sifli\/SFIntegrationWorkspace\/SifliOpenSpeechSDK\/SifliOpenSpeechSDK\/proto\/output\/common\/rpcmeta.pb.swift",
+      "kind": "IntegerLiteral",
+      "offset": 4341,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/Zhuanz\/hecq\/mac2018\/Sifli\/SFIntegrationWorkspace\/SifliOpenSpeechSDK\/SifliOpenSpeechSDK\/proto\/output\/common\/rpcmeta.pb.swift",
+      "kind": "IntegerLiteral",
+      "offset": 4458,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/Zhuanz\/hecq\/mac2018\/Sifli\/SFIntegrationWorkspace\/SifliOpenSpeechSDK\/SifliOpenSpeechSDK\/proto\/output\/common\/rpcmeta.pb.swift",
+      "kind": "IntegerLiteral",
+      "offset": 5051,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/Zhuanz\/hecq\/mac2018\/Sifli\/SFIntegrationWorkspace\/SifliOpenSpeechSDK\/SifliOpenSpeechSDK\/proto\/output\/common\/rpcmeta.pb.swift",
+      "kind": "IntegerLiteral",
+      "offset": 5124,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/Zhuanz\/hecq\/mac2018\/Sifli\/SFIntegrationWorkspace\/SifliOpenSpeechSDK\/SifliOpenSpeechSDK\/proto\/output\/common\/rpcmeta.pb.swift",
+      "kind": "StringLiteral",
+      "offset": 5932,
+      "length": 20,
+      "value": "\"data.speech.common\""
+    },
+    {
+      "filePath": "\/Users\/Zhuanz\/hecq\/mac2018\/Sifli\/SFIntegrationWorkspace\/SifliOpenSpeechSDK\/SifliOpenSpeechSDK\/proto\/output\/common\/rpcmeta.pb.swift",
+      "kind": "StringLiteral",
+      "offset": 6169,
+      "length": 14,
+      "value": "\".RequestMeta\""
+    },
+    {
+      "filePath": "\/Users\/Zhuanz\/hecq\/mac2018\/Sifli\/SFIntegrationWorkspace\/SifliOpenSpeechSDK\/SifliOpenSpeechSDK\/proto\/output\/common\/rpcmeta.pb.swift",
+      "kind": "StringLiteral",
+      "offset": 6250,
+      "length": 188,
+      "value": "\"\u0000\u0005Endpoint\u0000endpoint\u0000\u0005AppKey\u0000app_key\u0000\u0005AppID\u0000app_id\u0000\u0005ResourceID\u0000resource_id\u0000\u0005ConnectionID\u0000connection_id\u0000\u0005SessionID\u0000session_id\u0000\u0005Sequence\u0000sequence\u0000\""
+    },
+    {
+      "filePath": "\/Users\/Zhuanz\/hecq\/mac2018\/Sifli\/SFIntegrationWorkspace\/SifliOpenSpeechSDK\/SifliOpenSpeechSDK\/proto\/output\/common\/rpcmeta.pb.swift",
+      "kind": "StringLiteral",
+      "offset": 9194,
+      "length": 14,
+      "value": "\".BillingItem\""
+    },
+    {
+      "filePath": "\/Users\/Zhuanz\/hecq\/mac2018\/Sifli\/SFIntegrationWorkspace\/SifliOpenSpeechSDK\/SifliOpenSpeechSDK\/proto\/output\/common\/rpcmeta.pb.swift",
+      "kind": "StringLiteral",
+      "offset": 9275,
+      "length": 46,
+      "value": "\"\u0000\u0005Unit\u0000unit\u0000\u0005Quantity\u0000quantity\u0000\""
+    },
+    {
+      "filePath": "\/Users\/Zhuanz\/hecq\/mac2018\/Sifli\/SFIntegrationWorkspace\/SifliOpenSpeechSDK\/SifliOpenSpeechSDK\/proto\/output\/common\/rpcmeta.pb.swift",
+      "kind": "StringLiteral",
+      "offset": 10779,
+      "length": 10,
+      "value": "\".Billing\""
+    },
+    {
+      "filePath": "\/Users\/Zhuanz\/hecq\/mac2018\/Sifli\/SFIntegrationWorkspace\/SifliOpenSpeechSDK\/SifliOpenSpeechSDK\/proto\/output\/common\/rpcmeta.pb.swift",
+      "kind": "StringLiteral",
+      "offset": 10856,
+      "length": 85,
+      "value": "\"\u0000\u0005Items\u0000items\u0000\u0005DurationMsec\u0000duration_msec\u0000\u0005WordCount\u0000word_count\u0000\""
+    },
+    {
+      "filePath": "\/Users\/Zhuanz\/hecq\/mac2018\/Sifli\/SFIntegrationWorkspace\/SifliOpenSpeechSDK\/SifliOpenSpeechSDK\/proto\/output\/common\/rpcmeta.pb.swift",
+      "kind": "StringLiteral",
+      "offset": 12666,
+      "length": 15,
+      "value": "\".ResponseMeta\""
+    },
+    {
+      "filePath": "\/Users\/Zhuanz\/hecq\/mac2018\/Sifli\/SFIntegrationWorkspace\/SifliOpenSpeechSDK\/SifliOpenSpeechSDK\/proto\/output\/common\/rpcmeta.pb.swift",
+      "kind": "StringLiteral",
+      "offset": 12748,
+      "length": 133,
+      "value": "\"\u0000\u0005SessionID\u0000session_id\u0000\u0005Sequence\u0000sequence\u0000\u0005StatusCode\u0000status_code\u0000\u0005Message\u0000message\u0000\u0005Billing\u0000billing\u0000\""
+    },
+    {
+      "filePath": "\/Users\/Zhuanz\/hecq\/mac2018\/Sifli\/SFIntegrationWorkspace\/SifliOpenSpeechSDK\/SifliOpenSpeechSDK\/proto\/output\/products\/understanding\/base\/au_base.pb.swift",
+      "kind": "IntegerLiteral",
+      "offset": 5177,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/Zhuanz\/hecq\/mac2018\/Sifli\/SFIntegrationWorkspace\/SifliOpenSpeechSDK\/SifliOpenSpeechSDK\/proto\/output\/products\/understanding\/base\/au_base.pb.swift",
+      "kind": "IntegerLiteral",
+      "offset": 5203,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/Zhuanz\/hecq\/mac2018\/Sifli\/SFIntegrationWorkspace\/SifliOpenSpeechSDK\/SifliOpenSpeechSDK\/proto\/output\/products\/understanding\/base\/au_base.pb.swift",
+      "kind": "IntegerLiteral",
+      "offset": 5235,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/Zhuanz\/hecq\/mac2018\/Sifli\/SFIntegrationWorkspace\/SifliOpenSpeechSDK\/SifliOpenSpeechSDK\/proto\/output\/products\/understanding\/base\/au_base.pb.swift",
+      "kind": "IntegerLiteral",
+      "offset": 5301,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/Zhuanz\/hecq\/mac2018\/Sifli\/SFIntegrationWorkspace\/SifliOpenSpeechSDK\/SifliOpenSpeechSDK\/proto\/output\/products\/understanding\/base\/au_base.pb.swift",
+      "kind": "IntegerLiteral",
+      "offset": 6378,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/Zhuanz\/hecq\/mac2018\/Sifli\/SFIntegrationWorkspace\/SifliOpenSpeechSDK\/SifliOpenSpeechSDK\/proto\/output\/products\/understanding\/base\/au_base.pb.swift",
+      "kind": "IntegerLiteral",
+      "offset": 6404,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/Zhuanz\/hecq\/mac2018\/Sifli\/SFIntegrationWorkspace\/SifliOpenSpeechSDK\/SifliOpenSpeechSDK\/proto\/output\/products\/understanding\/base\/au_base.pb.swift",
+      "kind": "Array",
+      "offset": 6798,
+      "length": 2,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/Zhuanz\/hecq\/mac2018\/Sifli\/SFIntegrationWorkspace\/SifliOpenSpeechSDK\/SifliOpenSpeechSDK\/proto\/output\/products\/understanding\/base\/au_base.pb.swift",
+      "kind": "IntegerLiteral",
+      "offset": 6864,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/Zhuanz\/hecq\/mac2018\/Sifli\/SFIntegrationWorkspace\/SifliOpenSpeechSDK\/SifliOpenSpeechSDK\/proto\/output\/products\/understanding\/base\/au_base.pb.swift",
+      "kind": "IntegerLiteral",
+      "offset": 6890,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/Zhuanz\/hecq\/mac2018\/Sifli\/SFIntegrationWorkspace\/SifliOpenSpeechSDK\/SifliOpenSpeechSDK\/proto\/output\/products\/understanding\/base\/au_base.pb.swift",
+      "kind": "IntegerLiteral",
+      "offset": 6918,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/Zhuanz\/hecq\/mac2018\/Sifli\/SFIntegrationWorkspace\/SifliOpenSpeechSDK\/SifliOpenSpeechSDK\/proto\/output\/products\/understanding\/base\/au_base.pb.swift",
+      "kind": "Dictionary",
+      "offset": 6966,
+      "length": 3,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/Zhuanz\/hecq\/mac2018\/Sifli\/SFIntegrationWorkspace\/SifliOpenSpeechSDK\/SifliOpenSpeechSDK\/proto\/output\/products\/understanding\/base\/au_base.pb.swift",
+      "kind": "IntegerLiteral",
+      "offset": 7401,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/Zhuanz\/hecq\/mac2018\/Sifli\/SFIntegrationWorkspace\/SifliOpenSpeechSDK\/SifliOpenSpeechSDK\/proto\/output\/products\/understanding\/base\/au_base.pb.swift",
+      "kind": "Array",
+      "offset": 7825,
+      "length": 2,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/Zhuanz\/hecq\/mac2018\/Sifli\/SFIntegrationWorkspace\/SifliOpenSpeechSDK\/SifliOpenSpeechSDK\/proto\/output\/products\/understanding\/base\/au_base.pb.swift",
+      "kind": "IntegerLiteral",
+      "offset": 7856,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/Zhuanz\/hecq\/mac2018\/Sifli\/SFIntegrationWorkspace\/SifliOpenSpeechSDK\/SifliOpenSpeechSDK\/proto\/output\/products\/understanding\/base\/au_base.pb.swift",
+      "kind": "IntegerLiteral",
+      "offset": 7892,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/Zhuanz\/hecq\/mac2018\/Sifli\/SFIntegrationWorkspace\/SifliOpenSpeechSDK\/SifliOpenSpeechSDK\/proto\/output\/products\/understanding\/base\/au_base.pb.swift",
+      "kind": "Dictionary",
+      "offset": 8015,
+      "length": 3,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/Zhuanz\/hecq\/mac2018\/Sifli\/SFIntegrationWorkspace\/SifliOpenSpeechSDK\/SifliOpenSpeechSDK\/proto\/output\/products\/understanding\/base\/au_base.pb.swift",
+      "kind": "IntegerLiteral",
+      "offset": 8413,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/Zhuanz\/hecq\/mac2018\/Sifli\/SFIntegrationWorkspace\/SifliOpenSpeechSDK\/SifliOpenSpeechSDK\/proto\/output\/products\/understanding\/base\/au_base.pb.swift",
+      "kind": "IntegerLiteral",
+      "offset": 8443,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/Zhuanz\/hecq\/mac2018\/Sifli\/SFIntegrationWorkspace\/SifliOpenSpeechSDK\/SifliOpenSpeechSDK\/proto\/output\/products\/understanding\/base\/au_base.pb.swift",
+      "kind": "Dictionary",
+      "offset": 8905,
+      "length": 3,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/Zhuanz\/hecq\/mac2018\/Sifli\/SFIntegrationWorkspace\/SifliOpenSpeechSDK\/SifliOpenSpeechSDK\/proto\/output\/products\/understanding\/base\/au_base.pb.swift",
+      "kind": "IntegerLiteral",
+      "offset": 9355,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/Zhuanz\/hecq\/mac2018\/Sifli\/SFIntegrationWorkspace\/SifliOpenSpeechSDK\/SifliOpenSpeechSDK\/proto\/output\/products\/understanding\/base\/au_base.pb.swift",
+      "kind": "IntegerLiteral",
+      "offset": 9385,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/Zhuanz\/hecq\/mac2018\/Sifli\/SFIntegrationWorkspace\/SifliOpenSpeechSDK\/SifliOpenSpeechSDK\/proto\/output\/products\/understanding\/base\/au_base.pb.swift",
+      "kind": "IntegerLiteral",
+      "offset": 10845,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/Zhuanz\/hecq\/mac2018\/Sifli\/SFIntegrationWorkspace\/SifliOpenSpeechSDK\/SifliOpenSpeechSDK\/proto\/output\/products\/understanding\/base\/au_base.pb.swift",
+      "kind": "IntegerLiteral",
+      "offset": 10868,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/Zhuanz\/hecq\/mac2018\/Sifli\/SFIntegrationWorkspace\/SifliOpenSpeechSDK\/SifliOpenSpeechSDK\/proto\/output\/products\/understanding\/base\/au_base.pb.swift",
+      "kind": "IntegerLiteral",
+      "offset": 10894,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/Zhuanz\/hecq\/mac2018\/Sifli\/SFIntegrationWorkspace\/SifliOpenSpeechSDK\/SifliOpenSpeechSDK\/proto\/output\/products\/understanding\/base\/au_base.pb.swift",
+      "kind": "StringLiteral",
+      "offset": 28680,
+      "length": 27,
+      "value": "\"data.speech.understanding\""
+    },
+    {
+      "filePath": "\/Users\/Zhuanz\/hecq\/mac2018\/Sifli\/SFIntegrationWorkspace\/SifliOpenSpeechSDK\/SifliOpenSpeechSDK\/proto\/output\/products\/understanding\/base\/au_base.pb.swift",
+      "kind": "StringLiteral",
+      "offset": 28865,
+      "length": 454,
+      "value": "\"\u0000\u0002\u0000ERROR_UNSPECIFIED\u0000\u0002\\m\u0002INVALID_REQUEST\u0000\u0001LONG_AUDIO\u0000\u0001LARGE_PACKET\u0000\u0001INVALID_FORMAT\u0000\u0001SILENT_AUDIO\u0000\u0001EMPTY_AUDIO\u0000\u0002_\u0001PERMISSION_DENIED\u0000\u0002e\u0001LIMIT_QPS\u0000\u0001LIMIT_COUNT\u0000\u0001SERVER_BUSY\u0000\u0002E\u0003ERROR_PARAMS\u0000\u0002\\T\u0002SUCCESS\u0000\u0002d\u0001ERROR_PROCESSING\u0000\u0002d\u0001TIMEOUT_WAITING\u0000\u0001TIMEOUT_PROCESSING\u0000\u0002c\u0001INTERRUPTED\u0000\u0002Q\u0006AUDIO_DOWNLOAD_FAIL\u0000\u0002G@\u0002ERROR_UNKNOWN\u0000\""
+    },
+    {
+      "filePath": "\/Users\/Zhuanz\/hecq\/mac2018\/Sifli\/SFIntegrationWorkspace\/SifliOpenSpeechSDK\/SifliOpenSpeechSDK\/proto\/output\/products\/understanding\/base\/au_base.pb.swift",
+      "kind": "StringLiteral",
+      "offset": 29495,
+      "length": 60,
+      "value": "\"\u0000\u0002\u0000NOTIFICATION_UNSPECIFIED\u0000\u0002h\u000FDISCONNECT\u0000\""
+    },
+    {
+      "filePath": "\/Users\/Zhuanz\/hecq\/mac2018\/Sifli\/SFIntegrationWorkspace\/SifliOpenSpeechSDK\/SifliOpenSpeechSDK\/proto\/output\/products\/understanding\/base\/au_base.pb.swift",
+      "kind": "StringLiteral",
+      "offset": 29775,
+      "length": 7,
+      "value": "\".Word\""
+    },
+    {
+      "filePath": "\/Users\/Zhuanz\/hecq\/mac2018\/Sifli\/SFIntegrationWorkspace\/SifliOpenSpeechSDK\/SifliOpenSpeechSDK\/proto\/output\/products\/understanding\/base\/au_base.pb.swift",
+      "kind": "StringLiteral",
+      "offset": 29849,
+      "length": 101,
+      "value": "\"\u0000\u0001text\u0000\u0003start_time\u0000\u0003end_time\u0000\u0003blank_duration\u0000\u0001pronounce\u0000\u0001confidence\u0000\""
+    },
+    {
+      "filePath": "\/Users\/Zhuanz\/hecq\/mac2018\/Sifli\/SFIntegrationWorkspace\/SifliOpenSpeechSDK\/SifliOpenSpeechSDK\/proto\/output\/products\/understanding\/base\/au_base.pb.swift",
+      "kind": "StringLiteral",
+      "offset": 32469,
+      "length": 20,
+      "value": "\".UtteranceAddition\""
+    },
+    {
+      "filePath": "\/Users\/Zhuanz\/hecq\/mac2018\/Sifli\/SFIntegrationWorkspace\/SifliOpenSpeechSDK\/SifliOpenSpeechSDK\/proto\/output\/products\/understanding\/base\/au_base.pb.swift",
+      "kind": "StringLiteral",
+      "offset": 33290,
+      "length": 17,
+      "value": "\".ResultAddition\""
+    },
+    {
+      "filePath": "\/Users\/Zhuanz\/hecq\/mac2018\/Sifli\/SFIntegrationWorkspace\/SifliOpenSpeechSDK\/SifliOpenSpeechSDK\/proto\/output\/products\/understanding\/base\/au_base.pb.swift",
+      "kind": "StringLiteral",
+      "offset": 34097,
+      "length": 12,
+      "value": "\".Utterance\""
+    },
+    {
+      "filePath": "\/Users\/Zhuanz\/hecq\/mac2018\/Sifli\/SFIntegrationWorkspace\/SifliOpenSpeechSDK\/SifliOpenSpeechSDK\/proto\/output\/products\/understanding\/base\/au_base.pb.swift",
+      "kind": "StringLiteral",
+      "offset": 34176,
+      "length": 159,
+      "value": "\"\u0000\u0001text\u0000\u0003start_time\u0000\u0003end_time\u0000\u0001definite\u0000\u0001words\u0000\u0001language\u0000\u0001confidence\u0000\u0001speaker\u0000\u0003channel_id\u0000\u0002[\u0001additions\u0000\""
+    },
+    {
+      "filePath": "\/Users\/Zhuanz\/hecq\/mac2018\/Sifli\/SFIntegrationWorkspace\/SifliOpenSpeechSDK\/SifliOpenSpeechSDK\/proto\/output\/products\/understanding\/base\/au_base.pb.swift",
+      "kind": "StringLiteral",
+      "offset": 38318,
+      "length": 17,
+      "value": "\".LanguageDetail\""
+    },
+    {
+      "filePath": "\/Users\/Zhuanz\/hecq\/mac2018\/Sifli\/SFIntegrationWorkspace\/SifliOpenSpeechSDK\/SifliOpenSpeechSDK\/proto\/output\/products\/understanding\/base\/au_base.pb.swift",
+      "kind": "StringLiteral",
+      "offset": 38402,
+      "length": 15,
+      "value": "\"\u0000\u0001prob\u0000\""
+    },
+    {
+      "filePath": "\/Users\/Zhuanz\/hecq\/mac2018\/Sifli\/SFIntegrationWorkspace\/SifliOpenSpeechSDK\/SifliOpenSpeechSDK\/proto\/output\/products\/understanding\/base\/au_base.pb.swift",
+      "kind": "StringLiteral",
+      "offset": 39648,
+      "length": 9,
+      "value": "\".Result\""
+    },
+    {
+      "filePath": "\/Users\/Zhuanz\/hecq\/mac2018\/Sifli\/SFIntegrationWorkspace\/SifliOpenSpeechSDK\/SifliOpenSpeechSDK\/proto\/output\/products\/understanding\/base\/au_base.pb.swift",
+      "kind": "StringLiteral",
+      "offset": 39724,
+      "length": 230,
+      "value": "\"\u0000\u0001text\u0000\u0001utterances\u0000\u0001confidence\u0000\u0003global_confidence\u0000\u0001language\u0000\u0003language_details\u0000\u0001termination\u0000\u0001volume\u0000\u0003speech_rate\u0000\u0003result_type\u0000\u0003ori_text\u0000\u0001prefetch\u0000\u0002X\u0001additions\u0000\""
+    },
+    {
+      "filePath": "\/Users\/Zhuanz\/hecq\/mac2018\/Sifli\/SFIntegrationWorkspace\/SifliOpenSpeechSDK\/SifliOpenSpeechSDK\/proto\/output\/products\/understanding\/base\/au_base.pb.swift",
+      "kind": "StringLiteral",
+      "offset": 45078,
+      "length": 12,
+      "value": "\".AudioInfo\""
+    },
+    {
+      "filePath": "\/Users\/Zhuanz\/hecq\/mac2018\/Sifli\/SFIntegrationWorkspace\/SifliOpenSpeechSDK\/SifliOpenSpeechSDK\/proto\/output\/products\/understanding\/base\/au_base.pb.swift",
+      "kind": "StringLiteral",
+      "offset": 45157,
+      "length": 37,
+      "value": "\"\u0000\u0001duration\u0000\u0003speech_rate\u0000\""
+    },
+    {
+      "filePath": "\/Users\/Zhuanz\/hecq\/mac2018\/Sifli\/SFIntegrationWorkspace\/SifliOpenSpeechSDK\/SifliOpenSpeechSDK\/proto\/output\/products\/understanding\/base\/au_base.pb.swift",
+      "kind": "StringLiteral",
+      "offset": 46691,
+      "length": 6,
+      "value": "\".App\""
+    },
+    {
+      "filePath": "\/Users\/Zhuanz\/hecq\/mac2018\/Sifli\/SFIntegrationWorkspace\/SifliOpenSpeechSDK\/SifliOpenSpeechSDK\/proto\/output\/products\/understanding\/base\/au_base.pb.swift",
+      "kind": "StringLiteral",
+      "offset": 46764,
+      "length": 25,
+      "value": "\"\u0000\u0003work_flow_name\u0000\""
+    },
+    {
+      "filePath": "\/Users\/Zhuanz\/hecq\/mac2018\/Sifli\/SFIntegrationWorkspace\/SifliOpenSpeechSDK\/SifliOpenSpeechSDK\/proto\/output\/products\/understanding\/base\/au_base.pb.swift",
+      "kind": "StringLiteral",
+      "offset": 48029,
+      "length": 7,
+      "value": "\".User\""
+    },
+    {
+      "filePath": "\/Users\/Zhuanz\/hecq\/mac2018\/Sifli\/SFIntegrationWorkspace\/SifliOpenSpeechSDK\/SifliOpenSpeechSDK\/proto\/output\/products\/understanding\/base\/au_base.pb.swift",
+      "kind": "StringLiteral",
+      "offset": 48103,
+      "length": 75,
+      "value": "\"\u0000\u0001uid\u0000\u0001did\u0000\u0001platform\u0000\u0003sdk_version\u0000\u0003app_version\u0000\""
+    },
+    {
+      "filePath": "\/Users\/Zhuanz\/hecq\/mac2018\/Sifli\/SFIntegrationWorkspace\/SifliOpenSpeechSDK\/SifliOpenSpeechSDK\/proto\/output\/products\/understanding\/base\/au_base.pb.swift",
+      "kind": "StringLiteral",
+      "offset": 50391,
+      "length": 8,
+      "value": "\".Audio\""
+    },
+    {
+      "filePath": "\/Users\/Zhuanz\/hecq\/mac2018\/Sifli\/SFIntegrationWorkspace\/SifliOpenSpeechSDK\/SifliOpenSpeechSDK\/proto\/output\/products\/understanding\/base\/au_base.pb.swift",
+      "kind": "StringLiteral",
+      "offset": 50466,
+      "length": 210,
+      "value": "\"\u0000\u0001data\u0000\u0001url\u0000\u0003url_type\u0000\u0001format\u0000\u0001codec\u0000\u0001language\u0000\u0001rate\u0000\u0001bits\u0000\u0001channel\u0000\u0003tos_bucket\u0000\u0003tos_access_key\u0000\u0003audio_tos_object\u0000\u0003role_trn\u0000\u0003binary_data\u0000\""
+    },
+    {
+      "filePath": "\/Users\/Zhuanz\/hecq\/mac2018\/Sifli\/SFIntegrationWorkspace\/SifliOpenSpeechSDK\/SifliOpenSpeechSDK\/proto\/output\/products\/understanding\/base\/au_base.pb.swift",
+      "kind": "StringLiteral",
+      "offset": 55156,
+      "length": 18,
+      "value": "\".AsrNotification\""
+    },
+    {
+      "filePath": "\/Users\/Zhuanz\/hecq\/mac2018\/Sifli\/SFIntegrationWorkspace\/SifliOpenSpeechSDK\/SifliOpenSpeechSDK\/proto\/output\/products\/understanding\/base\/au_base.pb.swift",
+      "kind": "StringLiteral",
+      "offset": 55241,
+      "length": 29,
+      "value": "\"\u0000\u0001code\u0000\u0001message\u0000\""
+    },
+    {
+      "filePath": "\/Users\/Zhuanz\/hecq\/mac2018\/Sifli\/SFIntegrationWorkspace\/SifliOpenSpeechSDK\/SifliOpenSpeechSDK\/proto\/output\/products\/understanding\/base\/au_base.pb.swift",
+      "kind": "StringLiteral",
+      "offset": 56764,
+      "length": 12,
+      "value": "\".ReqParams\""
+    },
+    {
+      "filePath": "\/Users\/Zhuanz\/hecq\/mac2018\/Sifli\/SFIntegrationWorkspace\/SifliOpenSpeechSDK\/SifliOpenSpeechSDK\/proto\/output\/products\/understanding\/base\/au_base.pb.swift",
+      "kind": "StringLiteral",
+      "offset": 56843,
+      "length": 888,
+      "value": "\"\u0000\u0003model_name\u0000\u0003config_name\u0000\u0003enable_vad\u0000\u0003enable_punc\u0000\u0003enable_itn\u0000\u0003enable_ddc\u0000\u0003enable_resample\u0000\u0003vad_signal\u0000\u0003enable_translate\u0000\u0003disable_end_punc\u0000\u0003enable_speaker_info\u0000\u0003enable_channel_split\u0000\u0003app_lang\u0000\u0001country\u0000\u0003audio_type\u0000\u0003enable_lid\u0000\u0003reco2act_num_spk\u0000\u0003reco2max_num_spk\u0000\u0003enable_interrupt\u0000\u0003vad_segment\u0000\u0003enable_ori_text\u0000\u0003enable_nonstream\u0000\u0004\tshow_utterances\u0000\u0003show_words\u0000\u0003show_duration\u0000\u0003show_language\u0000\u0003show_volume\u0000\u0004\u0002show_speech_rate\u0000\u0003show_prefetch\u0000\u0003result_type\u0000\u0004\u0016start_silence_time\u0000\u0003end_silence_time\u0000\u0003vad_silence_time\u0000\u0003min_silence_time\u0000\u0003vad_mode\u0000\u0003vad_segment_duration\u0000\u0003end_window_size\u0000\u0003force_to_speech_time\u0000\u0002 corpus\u0000\u0001notification\u0000\u0003sensitive_words_filter\u0000\u0004D\u0004show_volume_v\u0000\""
+    },
+    {
+      "filePath": "\/Users\/Zhuanz\/hecq\/mac2018\/Sifli\/SFIntegrationWorkspace\/SifliOpenSpeechSDK\/SifliOpenSpeechSDK\/proto\/output\/products\/understanding\/base\/au_base.pb.swift",
+      "kind": "IntegerLiteral",
+      "offset": 58376,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/Zhuanz\/hecq\/mac2018\/Sifli\/SFIntegrationWorkspace\/SifliOpenSpeechSDK\/SifliOpenSpeechSDK\/proto\/output\/products\/understanding\/base\/au_base.pb.swift",
+      "kind": "IntegerLiteral",
+      "offset": 58411,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/Zhuanz\/hecq\/mac2018\/Sifli\/SFIntegrationWorkspace\/SifliOpenSpeechSDK\/SifliOpenSpeechSDK\/proto\/output\/products\/understanding\/base\/au_base.pb.swift",
+      "kind": "IntegerLiteral",
+      "offset": 58910,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/Zhuanz\/hecq\/mac2018\/Sifli\/SFIntegrationWorkspace\/SifliOpenSpeechSDK\/SifliOpenSpeechSDK\/proto\/output\/products\/understanding\/base\/au_base.pb.swift",
+      "kind": "IntegerLiteral",
+      "offset": 58945,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/Zhuanz\/hecq\/mac2018\/Sifli\/SFIntegrationWorkspace\/SifliOpenSpeechSDK\/SifliOpenSpeechSDK\/proto\/output\/products\/understanding\/base\/au_base.pb.swift",
+      "kind": "IntegerLiteral",
+      "offset": 58980,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/Zhuanz\/hecq\/mac2018\/Sifli\/SFIntegrationWorkspace\/SifliOpenSpeechSDK\/SifliOpenSpeechSDK\/proto\/output\/products\/understanding\/base\/au_base.pb.swift",
+      "kind": "IntegerLiteral",
+      "offset": 59015,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/Zhuanz\/hecq\/mac2018\/Sifli\/SFIntegrationWorkspace\/SifliOpenSpeechSDK\/SifliOpenSpeechSDK\/proto\/output\/products\/understanding\/base\/au_base.pb.swift",
+      "kind": "IntegerLiteral",
+      "offset": 59090,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/Zhuanz\/hecq\/mac2018\/Sifli\/SFIntegrationWorkspace\/SifliOpenSpeechSDK\/SifliOpenSpeechSDK\/proto\/output\/products\/understanding\/base\/au_base.pb.swift",
+      "kind": "IntegerLiteral",
+      "offset": 59124,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/Zhuanz\/hecq\/mac2018\/Sifli\/SFIntegrationWorkspace\/SifliOpenSpeechSDK\/SifliOpenSpeechSDK\/proto\/output\/products\/understanding\/base\/au_base.pb.swift",
+      "kind": "IntegerLiteral",
+      "offset": 59162,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/Zhuanz\/hecq\/mac2018\/Sifli\/SFIntegrationWorkspace\/SifliOpenSpeechSDK\/SifliOpenSpeechSDK\/proto\/output\/products\/understanding\/base\/au_base.pb.swift",
+      "kind": "StringLiteral",
+      "offset": 76607,
+      "length": 9,
+      "value": "\".Corpus\""
+    },
+    {
+      "filePath": "\/Users\/Zhuanz\/hecq\/mac2018\/Sifli\/SFIntegrationWorkspace\/SifliOpenSpeechSDK\/SifliOpenSpeechSDK\/proto\/output\/products\/understanding\/base\/au_base.pb.swift",
+      "kind": "StringLiteral",
+      "offset": 76683,
+      "length": 430,
+      "value": "\"\u0000\u0001context\u0000\u0003boosting_table_id\u0000\u0003boosting_table_name\u0000\u0003boosting_id\u0000\u0003nnlm_id\u0000\u0003correct_table_id\u0000\u0003correct_table_name\u0000\u0003punc_hot_words\u0000\u0003hot_words_list\u0000\u0003glossary_list\u0000\u0003correct_words\u0000\u0003regex_correct_table_id\u0000\u0003regex_correct_table_name\u0000\u0003glossary_table_id\u0000\u0003glossary_table_name\u0000\u0004.show_match_hot_words\u0000\u0003show_all_match_hot_words\u0000\u0003show_effective_hot_words\u0000\""
+    },
+    {
+      "filePath": "\/Users\/Zhuanz\/hecq\/mac2018\/Sifli\/SFIntegrationWorkspace\/SifliOpenSpeechSDK\/SifliOpenSpeechSDK\/proto\/output\/products\/understanding\/base\/au_base.pb.swift",
+      "kind": "Array",
+      "offset": 77515,
+      "length": 2,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/Zhuanz\/hecq\/mac2018\/Sifli\/SFIntegrationWorkspace\/SifliOpenSpeechSDK\/SifliOpenSpeechSDK\/proto\/output\/products\/understanding\/base\/au_base.pb.swift",
+      "kind": "Dictionary",
+      "offset": 77569,
+      "length": 3,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/Zhuanz\/hecq\/mac2018\/Sifli\/SFIntegrationWorkspace\/SifliOpenSpeechSDK\/SifliOpenSpeechSDK\/proto\/output\/common\/events.pb.swift",
+      "kind": "StringLiteral",
+      "offset": 8898,
+      "length": 1133,
+      "value": "\"\u0000\u0002\u0000None\u0000\tStartConnection\u0000\u0001StartTask\u0000\tFinishConnection\u0000\u0001FinishTask\u0000\n0ConnectionStarted\u0000\u0001TaskStarted\u0000\tConnectionFailed\u0000\u0001TaskFailed\u0000\tConnectionFinished\u0000\u0001TaskFinished\u0000\u00020StartSession\u0000\u0001CancelSession\u0000\u0001FinishSession\u0000\u00020SessionStarted\u0000\u0001SessionCanceled\u0000\u0001SessionFinished\u0000\u0001SessionFailed\u0000\tUsageResponse\u0000\u0001ChargeData\u0000\u0002.TaskRequest\u0000\u0001UpdateConfig\u0000\u0001ImageRequest\u0000\u00020AudioMuted\u0000\u00022SayHello\u0000\u00022TTSSentenceStart\u0000\u0001TTSSentenceEnd\u0000\u0001TTSResponse\u0000\u0002\u0007TTSEnded\u0000\u0001PodcastRoundStart\u0000\u0001PodcastRoundResponse\u0000\u0001PodcastRoundEnd\u0000\u0002X\u0001ASRInfo\u0000\u0001ASRResponse\u0000\u0002\bASREnded\u0000\u0002)ChatTTSText\u0000\u0001ChatTextQuery\u0000\u00021ChatResponse\u0000\u0001ChimeInStart\u0000\u0001ChimeInEnd\u0000\u0002\u0007ChatEnded\u0000\u0001ThinkStart\u0000\u0001ThinkResponse\u0000\u0001ThinkEnd\u0000\u0001ToolOutput\u0000\u0001FCResponseStart\u0000\u0001FCResponse\u0000\u0001FCResponseEnd\u0000\u0002T\u0001SourceSubtitleStart\u0000\u0001SourceSubtitleResponse\u0000\u0001SourceSubtitleEnd\u0000\u0001TranslationSubtitleStart\u0000\u0001TranslationSubtitleResponse\u0000\u0001TranslationSubtitleEnd\u0000\""
+    },
+    {
+      "filePath": "\/Users\/Zhuanz\/hecq\/mac2018\/Sifli\/SFIntegrationWorkspace\/SifliOpenSpeechSDK\/SifliOpenSpeechSDK\/Manager\/SifliOpenSpeechManager.swift",
+      "kind": "StringLiteral",
+      "offset": 246,
+      "length": 56,
+      "value": "\"wss:\/\/openspeech.bytedance.com\/api\/v4\/ast\/v2\/translate\""
+    },
+    {
+      "filePath": "\/Users\/Zhuanz\/hecq\/mac2018\/Sifli\/SFIntegrationWorkspace\/SifliOpenSpeechSDK\/SifliOpenSpeechSDK\/Manager\/SifliOpenSpeechManager.swift",
+      "kind": "StringLiteral",
+      "offset": 332,
+      "length": 25,
+      "value": "\"volc.service_type.10053\""
+    },
+    {
+      "filePath": "\/Users\/Zhuanz\/hecq\/mac2018\/Sifli\/SFIntegrationWorkspace\/SifliOpenSpeechSDK\/SifliOpenSpeechSDK\/Manager\/SifliOpenSpeechManager.swift",
+      "kind": "StringLiteral",
+      "offset": 418,
+      "length": 36,
+      "value": "\"com.sifli.openspeech.manager.state\""
+    },
+    {
+      "filePath": "\/Users\/Zhuanz\/hecq\/mac2018\/Sifli\/SFIntegrationWorkspace\/SifliOpenSpeechSDK\/SifliOpenSpeechSDK\/Manager\/SifliOpenSpeechManager.swift",
+      "kind": "StringLiteral",
+      "offset": 725,
+      "length": 4,
+      "value": "\"zh\""
+    },
+    {
+      "filePath": "\/Users\/Zhuanz\/hecq\/mac2018\/Sifli\/SFIntegrationWorkspace\/SifliOpenSpeechSDK\/SifliOpenSpeechSDK\/Manager\/SifliOpenSpeechManager.swift",
+      "kind": "StringLiteral",
+      "offset": 759,
+      "length": 4,
+      "value": "\"en\""
+    },
+    {
+      "filePath": "\/Users\/Zhuanz\/hecq\/mac2018\/Sifli\/SFIntegrationWorkspace\/SifliOpenSpeechSDK\/SifliOpenSpeechSDK\/Manager\/SifliOpenSpeechManager.swift",
+      "kind": "StringLiteral",
+      "offset": 788,
+      "length": 5,
+      "value": "\"s2s\""
+    },
+    {
+      "filePath": "\/Users\/Zhuanz\/hecq\/mac2018\/Sifli\/SFIntegrationWorkspace\/SifliOpenSpeechSDK\/SifliOpenSpeechSDK\/Manager\/SifliOpenSpeechManager.swift",
+      "kind": "StringLiteral",
+      "offset": 867,
+      "length": 10,
+      "value": "\"ogg_opus\""
+    },
+    {
+      "filePath": "\/Users\/Zhuanz\/hecq\/mac2018\/Sifli\/SFIntegrationWorkspace\/SifliOpenSpeechSDK\/SifliOpenSpeechSDK\/Manager\/SifliOpenSpeechManager.swift",
+      "kind": "BooleanLiteral",
+      "offset": 1033,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/Zhuanz\/hecq\/mac2018\/Sifli\/SFIntegrationWorkspace\/SifliOpenSpeechSDK\/SifliOpenSpeechSDK\/Manager\/SifliOpenSpeechManager.swift",
+      "kind": "BooleanLiteral",
+      "offset": 1072,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/Zhuanz\/hecq\/mac2018\/Sifli\/SFIntegrationWorkspace\/SifliOpenSpeechSDK\/SifliOpenSpeechSDK\/proto\/output\/products\/understanding\/ast\/ast_service.pb.swift",
+      "kind": "IntegerLiteral",
+      "offset": 1519,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/Zhuanz\/hecq\/mac2018\/Sifli\/SFIntegrationWorkspace\/SifliOpenSpeechSDK\/SifliOpenSpeechSDK\/proto\/output\/products\/understanding\/ast\/ast_service.pb.swift",
+      "kind": "BooleanLiteral",
+      "offset": 2057,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/Zhuanz\/hecq\/mac2018\/Sifli\/SFIntegrationWorkspace\/SifliOpenSpeechSDK\/SifliOpenSpeechSDK\/proto\/output\/products\/understanding\/ast\/ast_service.pb.swift",
+      "kind": "IntegerLiteral",
+      "offset": 6865,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/Zhuanz\/hecq\/mac2018\/Sifli\/SFIntegrationWorkspace\/SifliOpenSpeechSDK\/SifliOpenSpeechSDK\/proto\/output\/products\/understanding\/ast\/ast_service.pb.swift",
+      "kind": "IntegerLiteral",
+      "offset": 6891,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/Zhuanz\/hecq\/mac2018\/Sifli\/SFIntegrationWorkspace\/SifliOpenSpeechSDK\/SifliOpenSpeechSDK\/proto\/output\/products\/understanding\/ast\/ast_service.pb.swift",
+      "kind": "BooleanLiteral",
+      "offset": 6915,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/Zhuanz\/hecq\/mac2018\/Sifli\/SFIntegrationWorkspace\/SifliOpenSpeechSDK\/SifliOpenSpeechSDK\/proto\/output\/products\/understanding\/ast\/ast_service.pb.swift",
+      "kind": "IntegerLiteral",
+      "offset": 6953,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/Zhuanz\/hecq\/mac2018\/Sifli\/SFIntegrationWorkspace\/SifliOpenSpeechSDK\/SifliOpenSpeechSDK\/proto\/output\/products\/understanding\/ast\/ast_service.pb.swift",
+      "kind": "StringLiteral",
+      "offset": 7216,
+      "length": 17,
+      "value": "\"data.speech.ast\""
+    },
+    {
+      "filePath": "\/Users\/Zhuanz\/hecq\/mac2018\/Sifli\/SFIntegrationWorkspace\/SifliOpenSpeechSDK\/SifliOpenSpeechSDK\/proto\/output\/products\/understanding\/ast\/ast_service.pb.swift",
+      "kind": "StringLiteral",
+      "offset": 7445,
+      "length": 12,
+      "value": "\".ReqParams\""
+    },
+    {
+      "filePath": "\/Users\/Zhuanz\/hecq\/mac2018\/Sifli\/SFIntegrationWorkspace\/SifliOpenSpeechSDK\/SifliOpenSpeechSDK\/proto\/output\/products\/understanding\/ast\/ast_service.pb.swift",
+      "kind": "StringLiteral",
+      "offset": 7524,
+      "length": 196,
+      "value": "\"\u0000\u0001mode\u0000\u0003source_language\u0000\u0003target_language\u0000\u0003speaker_id\u0000\u0003speech_rate\u0000\u0003enable_source_language_detect\u0000\u0003is_custom_speaker\u0000\u0003tts_resource_id\u0000\u0002\\\u0001corpus\u0000\""
+    },
+    {
+      "filePath": "\/Users\/Zhuanz\/hecq\/mac2018\/Sifli\/SFIntegrationWorkspace\/SifliOpenSpeechSDK\/SifliOpenSpeechSDK\/proto\/output\/products\/understanding\/ast\/ast_service.pb.swift",
+      "kind": "StringLiteral",
+      "offset": 11443,
+      "length": 19,
+      "value": "\".TranslateRequest\""
+    },
+    {
+      "filePath": "\/Users\/Zhuanz\/hecq\/mac2018\/Sifli\/SFIntegrationWorkspace\/SifliOpenSpeechSDK\/SifliOpenSpeechSDK\/proto\/output\/products\/understanding\/ast\/ast_service.pb.swift",
+      "kind": "StringLiteral",
+      "offset": 11529,
+      "length": 112,
+      "value": "\"\u0000\u0003request_meta\u0000\u0001event\u0000\u0001user\u0000\u0003source_audio\u0000\u0003target_audio\u0000\u0001request\u0000\u0001denoise\u0000\""
+    },
+    {
+      "filePath": "\/Users\/Zhuanz\/hecq\/mac2018\/Sifli\/SFIntegrationWorkspace\/SifliOpenSpeechSDK\/SifliOpenSpeechSDK\/proto\/output\/products\/understanding\/ast\/ast_service.pb.swift",
+      "kind": "StringLiteral",
+      "offset": 16775,
+      "length": 20,
+      "value": "\".TranslateResponse\""
+    },
+    {
+      "filePath": "\/Users\/Zhuanz\/hecq\/mac2018\/Sifli\/SFIntegrationWorkspace\/SifliOpenSpeechSDK\/SifliOpenSpeechSDK\/proto\/output\/products\/understanding\/ast\/ast_service.pb.swift",
+      "kind": "StringLiteral",
+      "offset": 16862,
+      "length": 128,
+      "value": "\"\u0000\u0003response_meta\u0000\u0001event\u0000\u0001data\u0000\u0001text\u0000\u0003start_time\u0000\u0003end_time\u0000\u0003spk_chg\u0000\u0003muted_duration_ms\u0000\""
+    }
+  ]
+}

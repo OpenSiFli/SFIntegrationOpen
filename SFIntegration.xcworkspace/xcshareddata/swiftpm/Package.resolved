@@ -1,0 +1,87 @@
+{
+  "originHash" : "6a7b196fa91a387ea5fdb298936872dc13828326f04b0d3e883024102967938a",
+  "pins" : [
+    {
+      "identity" : "sfssziparchiveplugin",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/OpenSiFli/SFSSZipArchivePlugin.git",
+      "state" : {
+        "revision" : "04000319f57f6d59e2157ecf5e43807aeba87766",
+        "version" : "1.0.4"
+      }
+    },
+    {
+      "identity" : "sifliguibuildersdk_ios",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/OpenSiFli/SifliGUIBuilderSDK_iOS.git",
+      "state" : {
+        "revision" : "f4b1707959807ea5cf9d4a28bb42f6c03d91df8c",
+        "version" : "1.0.1"
+      }
+    },
+    {
+      "identity" : "sifliimagelib_ios",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/OpenSiFli/SifliImageLib_ios.git",
+      "state" : {
+        "revision" : "769dfaae9dd8cee7d08f5a791e8a01c58c403e59",
+        "version" : "1.1.2"
+      }
+    },
+    {
+      "identity" : "sifliocore",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/OpenSiFli/SifliOCore.git",
+      "state" : {
+        "revision" : "864755084ed05e2c40e84a25033fe9011148d12a",
+        "version" : "2.2.8"
+      }
+    },
+    {
+      "identity" : "sifliotasdk_ios",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/OpenSiFli/SifliOtaSDK_iOS.git",
+      "state" : {
+        "revision" : "a83871d5c9b955c33f9c5369d802cf687bb26ec8",
+        "version" : "3.4.3"
+      }
+    },
+    {
+      "identity" : "siflipreviewsdk_ios",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/OpenSiFli/SifliPreviewSDK_ios.git",
+      "state" : {
+        "revision" : "6a46e4e1e4c11325510e1ca9b413f66c6fa279ec",
+        "version" : "3.3.11"
+      }
+    },
+    {
+      "identity" : "siflireadersdk_ios",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/OpenSiFli/siflireadersdk_ios.git",
+      "state" : {
+        "revision" : "46a86ee39642ee4d5ab4e2c892d80e3e59bec45f",
+        "version" : "2.0.2"
+      }
+    },
+    {
+      "identity" : "siflisol2model_ios",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/OpenSiFli/SifliSol2Model_iOS.git",
+      "state" : {
+        "revision" : "0a6f0537b777c52449e95c312e244f50d7475b50",
+        "version" : "3.3.11"
+      }
+    },
+    {
+      "identity" : "siflivideosdk_ios",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/OpenSiFli/SifliVideoSDK_ios.git",
+      "state" : {
+        "revision" : "1895d6333aadda52bdbf85b4ada80e52deac59f0",
+        "version" : "1.0.2"
+      }
+    }
+  ],
+  "version" : 3
+}

@@ -1,0 +1,6 @@
+framework module SifliSpeechTransferSDK {
+  umbrella header "SifliSpeechTransferSDK.h"
+  export *
+
+  module * { export * }
+}

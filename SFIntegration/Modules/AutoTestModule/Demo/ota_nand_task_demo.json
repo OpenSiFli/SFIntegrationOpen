@@ -1,0 +1,35 @@
+{
+    "taskId":"2023-08-21-01",//主控端生成的任务id
+    "type": "ota_nand",//任务类型
+    "deviceIdentifier":"",//设备id
+    "resourceZipUrl":"",//资源文件更新路径
+    "ctrlFileUrl":"http://10.23.30.196/sf_file/ctrl_packet.bin",//控制文件
+    "imageFileInfos":[
+        {
+            "fileUrl":"http://10.23.30.196/sf_file/outER_IROM1.bin",
+            "imageType":"0"//0~7
+        }
+    ],
+    "tryResume":false,//是否为重试
+    "responseFrequency":4
+}
+
+{
+    "taskId":"2023-08-21-01",
+    "type": "ota_nand",
+    "deviceIdentifier":"55ECC274-EF3F-1393-DEA8-4185A0B10AAD",
+    "resourceZipUrl":"",
+    "ctrlFileUrl":"http://10.23.30.196/sf_file/ctrl_packet.bin",
+    "imageFileInfos":[
+        {
+            "fileUrl":"http://10.23.30.196/sf_file/outER_IROM1.bin",
+            "imageType":"0"
+        }
+    ],
+    "tryResume":true,
+    "responseFrequency":4
+}
+
+{
+    "type": "ota_stop"
+}

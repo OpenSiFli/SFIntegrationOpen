@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="21507" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_12" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="21505"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner" customClass="OTATypeSelectVC" customModule="SifliOTAManagerDemo" customModuleProvider="target">
+            <connections>
+                <outlet property="view" destination="i5M-Pr-FkT" id="sfx-zR-JGt"/>
+            </connections>
+        </placeholder>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <view clearsContextBeforeDrawing="NO" contentMode="scaleToFill" id="i5M-Pr-FkT">
+            <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+            <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+            <subviews>
+                <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="iPM-6y-770">
+                    <rect key="frame" x="139.66666666666666" y="215" width="114" height="35"/>
+                    <state key="normal" title="Button"/>
+                    <buttonConfiguration key="configuration" style="filled" title="OTA Nor V2"/>
+                    <connections>
+                        <action selector="clickNorV2:" destination="-1" eventType="touchUpInside" id="0fq-sQ-Y30"/>
+                    </connections>
+                </button>
+                <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="abP-jb-hh0">
+                    <rect key="frame" x="140.66666666666666" y="140" width="112" height="35"/>
+                    <state key="normal" title="Button"/>
+                    <buttonConfiguration key="configuration" style="filled" title="OTA Nor V1"/>
+                    <connections>
+                        <action selector="clickNorV1:" destination="-1" eventType="touchUpInside" id="hls-nj-FK5"/>
+                    </connections>
+                </button>
+                <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="选择OTA版本" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="10U-DE-w3t">
+                    <rect key="frame" x="145.66666666666666" y="59" width="102" height="21"/>
+                    <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                    <color key="textColor" white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                    <nil key="highlightedColor"/>
+                </label>
+                <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="Hd1-w6-rwG">
+                    <rect key="frame" x="145.66666666666666" y="290" width="102" height="35"/>
+                    <state key="normal" title="Button"/>
+                    <buttonConfiguration key="configuration" style="filled" title="OTA Nand"/>
+                    <connections>
+                        <action selector="clickNand:" destination="-1" eventType="touchUpInside" id="c81-IH-ZHl"/>
+                    </connections>
+                </button>
+            </subviews>
+            <viewLayoutGuide key="safeArea" id="fnl-2z-Ty3"/>
+            <color key="backgroundColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+            <constraints>
+                <constraint firstItem="Hd1-w6-rwG" firstAttribute="centerX" secondItem="i5M-Pr-FkT" secondAttribute="centerX" id="3Js-4t-2hk"/>
+                <constraint firstItem="10U-DE-w3t" firstAttribute="top" secondItem="fnl-2z-Ty3" secondAttribute="top" id="9md-lO-tvB"/>
+                <constraint firstItem="iPM-6y-770" firstAttribute="top" secondItem="abP-jb-hh0" secondAttribute="bottom" constant="40" id="XAg-kO-8Gd"/>
+                <constraint firstItem="abP-jb-hh0" firstAttribute="top" secondItem="10U-DE-w3t" secondAttribute="bottom" constant="60" id="bvV-gV-Rtj"/>
+                <constraint firstItem="Hd1-w6-rwG" firstAttribute="top" secondItem="iPM-6y-770" secondAttribute="bottom" constant="40" id="psP-Tn-BHa"/>
+                <constraint firstItem="10U-DE-w3t" firstAttribute="centerX" secondItem="i5M-Pr-FkT" secondAttribute="centerX" id="uaW-3S-3Il"/>
+                <constraint firstItem="iPM-6y-770" firstAttribute="centerX" secondItem="i5M-Pr-FkT" secondAttribute="centerX" id="vjZ-C3-if5"/>
+                <constraint firstItem="abP-jb-hh0" firstAttribute="centerX" secondItem="i5M-Pr-FkT" secondAttribute="centerX" id="wfh-LH-Gul"/>
+            </constraints>
+            <point key="canvasLocation" x="54" y="-12"/>
+        </view>
+    </objects>
+</document>

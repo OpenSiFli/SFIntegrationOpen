@@ -1,0 +1,14 @@
+{
+    "taskId":"2023-0820-03",//主控端生成的任务id
+    "type": "ota_nor_v2",//任务类型
+    "deviceIdentifier":"",//设备id
+    "ctrlFileUrl":"http://xxxxx",//控制文件
+    "imageFileInfos":[
+        {
+            "fileUrl":"http:xxx",
+            "imageType":"0"//0~7
+        }
+    ],
+    "tryResume":false,//是否为重试
+    "responseFrequency":20
+}

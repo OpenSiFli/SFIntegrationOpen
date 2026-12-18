@@ -1,0 +1,37 @@
+// swift-interface-format-version: 1.0
+// swift-compiler-version: Apple Swift version 6.4.2 effective-5.10 (swiftlang-6.4.2.1.9 clang-2100.4.1.1)
+// swift-module-flags: -target arm64-apple-ios15.0 -enable-objc-interop -enable-library-evolution -language-mode 5 -O -enable-upcoming-feature DisableOutwardActorInference -enable-upcoming-feature InferSendableFromCaptures -enable-upcoming-feature GlobalActorIsolatedTypesUsability -enable-upcoming-feature MemberImportVisibility -enable-upcoming-feature InferIsolatedConformances -enable-upcoming-feature NonisolatedNonsendingByDefault -enable-experimental-feature DebugDescriptionMacro -enable-bare-slash-regex -module-name SifliOpenSpeechSDK
+// swift-module-flags-ignorable:  -formal-cxx-interoperability-mode=off -interface-compiler-version 6.4.2
+import Foundation
+import Swift
+import SwiftProtobuf
+import _Concurrency
+import _StringProcessing
+import _SwiftConcurrencyShims
+@objc @_inheritsConvenienceInitializers @_hasMissingDesignatedInitializers public class SifliOpenSpeechManager : ObjectiveC::NSObject {
+  public static let shared: SifliOpenSpeechSDK::SifliOpenSpeechManager
+  weak public var delegate: (any SifliOpenSpeechSDK::SifliOpenSpeechManagerDelegate)?
+  public func setApiKey(_ apiKey: Swift::String)
+  public func setLanguages(sourceLang: Swift::String, targetLang: Swift::String)
+  public func setMode(_ mode: Swift::String)
+  public func setTargetAudioFormat(_ format: Swift::String)
+  public func setSpeakerId(_ speakerId: Swift::String?)
+  public func startSession() -> Swift::Bool
+  public func pushPcm(_ pcm: Foundation::Data)
+  public func finishSession()
+  public func release()
+  @objc deinit
+}
+extension SifliOpenSpeechSDK::SifliOpenSpeechManager : Foundation::URLSessionWebSocketDelegate {
+  @objc dynamic public func urlSession(_ session: Foundation::URLSession, webSocketTask: Foundation::URLSessionWebSocketTask, didOpenWithProtocol protocol: Swift::String?)
+  @objc dynamic public func urlSession(_ session: Foundation::URLSession, webSocketTask: Foundation::URLSessionWebSocketTask, didCloseWith closeCode: Foundation::URLSessionWebSocketTask.Foundation::CloseCode, reason: Foundation::Data?)
+}
+@objc public protocol SifliOpenSpeechManagerDelegate : ObjectiveC::NSObjectProtocol {
+  @objc func onSessionStarted(_ sessionId: Swift::String)
+  @objc func onSourceText(_ text: Swift::String, eventCode: Swift::Int)
+  @objc func onTranslationText(_ text: Swift::String, eventCode: Swift::Int)
+  @objc func onTtsAudio(_ audioData: Foundation::Data, eventCode: Swift::Int)
+  @objc func onSessionFinished()
+  @objc func onError(_ errorCode: Swift::Int, message: Swift::String)
+  @objc func onLog(_ log: Swift::String)
+}

@@ -1,0 +1,13 @@
+# CocoaPods
+Pods/
+*.xcworkspace/xcuserdata/
+
+# Xcode
+DerivedData/
+build/
+xcuserdata/
+*.xcuserstate
+*.xcscmblueprint
+
+# macOS
+.DS_Store

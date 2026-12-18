@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="22154" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" colorMatched="YES">
+    <device id="retina6_12" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="22130"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <view contentMode="scaleToFill" id="iN0-l3-epB" customClass="SFEzipOptionView" customModule="SFIntegration" customModuleProvider="target">
+            <rect key="frame" x="0.0" y="0.0" width="387" height="210"/>
+            <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+            <subviews>
+                <segmentedControl opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="left" contentVerticalAlignment="top" segmentControlStyle="plain" selectedSegmentIndex="0" translatesAutoresizingMaskIntoConstraints="NO" id="aC1-rs-PQF" userLabel="rgbSeg">
+                    <rect key="frame" x="20" y="10" width="347" height="37"/>
+                    <constraints>
+                        <constraint firstAttribute="height" constant="36" id="Ngc-Js-ljU"/>
+                    </constraints>
+                    <segments>
+                        <segment title="RBG565"/>
+                        <segment title="RGB565A"/>
+                        <segment title="RGB888"/>
+                        <segment title="RGB888A"/>
+                    </segments>
+                    <connections>
+                        <action selector="onRgbSegValueChanged:" destination="iN0-l3-epB" eventType="valueChanged" id="cEk-BJ-LWq"/>
+                    </connections>
+                </segmentedControl>
+                <segmentedControl opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="left" contentVerticalAlignment="top" segmentControlStyle="plain" selectedSegmentIndex="0" translatesAutoresizingMaskIntoConstraints="NO" id="K59-yv-Lg2" userLabel="colorSeg">
+                    <rect key="frame" x="20" y="56" width="347" height="37"/>
+                    <constraints>
+                        <constraint firstAttribute="height" constant="36" id="biU-tj-V18"/>
+                    </constraints>
+                    <segments>
+                        <segment title="color type 0"/>
+                        <segment title="color type 1"/>
+                    </segments>
+                    <connections>
+                        <action selector="onColorSegValueChanged:" destination="iN0-l3-epB" eventType="valueChanged" id="1zf-b1-vbi"/>
+                    </connections>
+                </segmentedControl>
+                <segmentedControl opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="left" contentVerticalAlignment="top" segmentControlStyle="plain" selectedSegmentIndex="0" translatesAutoresizingMaskIntoConstraints="NO" id="HjB-6L-2Pv" userLabel="binSeg">
+                    <rect key="frame" x="20" y="102" width="347" height="37"/>
+                    <constraints>
+                        <constraint firstAttribute="height" constant="36" id="rUf-do-vEo"/>
+                    </constraints>
+                    <segments>
+                        <segment title="bin type 0"/>
+                        <segment title="bin type 1"/>
+                    </segments>
+                    <connections>
+                        <action selector="onBinSegValueChanged:" destination="iN0-l3-epB" eventType="valueChanged" id="626-39-BMg"/>
+                    </connections>
+                </segmentedControl>
+                <segmentedControl opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="left" contentVerticalAlignment="top" segmentControlStyle="plain" selectedSegmentIndex="0" translatesAutoresizingMaskIntoConstraints="NO" id="ThZ-et-iI0" userLabel="boardSeg">
+                    <rect key="frame" x="20" y="148" width="347" height="37"/>
+                    <constraints>
+                        <constraint firstAttribute="height" constant="36" id="afM-Bh-5xs"/>
+                    </constraints>
+                    <segments>
+                        <segment title="55x"/>
+                        <segment title="56x"/>
+                        <segment title="52x"/>
+                    </segments>
+                    <connections>
+                        <action selector="onBoardSegValueChanged:" destination="iN0-l3-epB" eventType="valueChanged" id="sJ2-fv-8hX"/>
+                    </connections>
+                </segmentedControl>
+            </subviews>
+            <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+            <constraints>
+                <constraint firstAttribute="trailing" secondItem="aC1-rs-PQF" secondAttribute="trailing" constant="20" id="0oo-D0-Tjy"/>
+                <constraint firstItem="HjB-6L-2Pv" firstAttribute="top" secondItem="K59-yv-Lg2" secondAttribute="bottom" constant="10" id="6Ws-M9-bRQ"/>
+                <constraint firstItem="ThZ-et-iI0" firstAttribute="leading" secondItem="HjB-6L-2Pv" secondAttribute="leading" id="Ix8-Ae-rq7"/>
+                <constraint firstItem="ThZ-et-iI0" firstAttribute="top" secondItem="HjB-6L-2Pv" secondAttribute="bottom" constant="10" id="S8M-Ti-0ct"/>
+                <constraint firstItem="aC1-rs-PQF" firstAttribute="top" secondItem="iN0-l3-epB" secondAttribute="top" constant="10" id="Shy-Xe-EqM"/>
+                <constraint firstItem="K59-yv-Lg2" firstAttribute="trailing" secondItem="aC1-rs-PQF" secondAttribute="trailing" id="V28-Zo-iDq"/>
+                <constraint firstItem="HjB-6L-2Pv" firstAttribute="leading" secondItem="K59-yv-Lg2" secondAttribute="leading" id="c7j-ie-IQ7"/>
+                <constraint firstItem="ThZ-et-iI0" firstAttribute="trailing" secondItem="HjB-6L-2Pv" secondAttribute="trailing" id="cZv-om-sTa"/>
+                <constraint firstItem="HjB-6L-2Pv" firstAttribute="trailing" secondItem="K59-yv-Lg2" secondAttribute="trailing" id="fTh-OS-gQu"/>
+                <constraint firstItem="K59-yv-Lg2" firstAttribute="leading" secondItem="aC1-rs-PQF" secondAttribute="leading" id="iV5-QN-gjL"/>
+                <constraint firstItem="aC1-rs-PQF" firstAttribute="leading" secondItem="iN0-l3-epB" secondAttribute="leading" constant="20" id="k9c-gG-iso"/>
+                <constraint firstItem="K59-yv-Lg2" firstAttribute="top" secondItem="aC1-rs-PQF" secondAttribute="bottom" constant="10" id="uAI-Ab-O8y"/>
+            </constraints>
+            <freeformSimulatedSizeMetrics key="simulatedDestinationMetrics"/>
+            <connections>
+                <outlet property="binSeg" destination="HjB-6L-2Pv" id="EKk-if-jQw"/>
+                <outlet property="boardSeg" destination="ThZ-et-iI0" id="p62-uN-4aT"/>
+                <outlet property="colorSeg" destination="K59-yv-Lg2" id="jBn-81-uQx"/>
+                <outlet property="rgbSeg" destination="aC1-rs-PQF" id="NeD-5R-qod"/>
+            </connections>
+            <point key="canvasLocation" x="125.95419847328243" y="-237.32394366197184"/>
+        </view>
+    </objects>
+    <resources>
+        <systemColor name="systemBackgroundColor">
+            <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+    </resources>
+</document>
