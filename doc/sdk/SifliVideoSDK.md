@@ -49,7 +49,7 @@ https://github.com/OpenSiFli/SifliVideoSDK_ios.git
 也可以在 `Package.swift` 的 dependencies 中添加：
 
 ```swift
-.package(url: "https://github.com/OpenSiFli/SifliVideoSDK_ios.git", from: "1.0.1")
+.package(url: "https://github.com/OpenSiFli/SifliVideoSDK_ios.git", from: "1.0.2")
 ```
 
 并在目标依赖中加入对应的 `SifliVideoSDK` 产品。
